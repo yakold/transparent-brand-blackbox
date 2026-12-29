@@ -1,0 +1,46 @@
+target: C:\Users\<user>\.local\bin\claude.exe
+size: 328540832
+sha256: 3aa9da6362ba934b2fd096415918aab8281aa8c9d0fd03341477de9fbfaf5454
+--- other claude binaries / versions ---
+DIR C:\Users\<user>\.local\bin
+  claude.exe 328540832
+  claude.exe.2.1.334.bak 419112096
+  claude.exe.2.1.353.bak 326468768
+DIR C:\Users\<user>\.local\share\claude\versions
+  2.1.352 321807008
+  2.1.353 326468768
+  2.1.358 328540832
+DIR C:\Users\<user>\.claude\downloads
+  claude-2.1.337-win32-x64.exe 381035680
+  claude-2.1.337-win32-x64.exe.zst 133164633
+  seg.tmp 397312
+  testz.bin 1294336
+  zseg.tmp 7335513
+--- Anthropic desktop / npm locations checked ---
+MISSING C:\Users\<user>\AppData\Local\AnthropicClaude
+MISSING C:\Users\<user>\AppData\Roaming\AnthropicClaude
+MISSING C:\Users\<user>\AppData\Roaming\Claude
+MISSING C:\Users\<user>\AppData\Local\Claude
+MISSING C:\Users\<user>\AppData\Roaming\npm\node_modules\@anthropic-ai\claude-code
+MISSING C:\Users\<user>\AppData\Local\pi-node\current\node_modules\@anthropic-ai
+MISSING C:\Users\<user>\.bun\install\global\node_modules\@anthropic-ai
+EXISTS  C:\Users\<user>\.claude
+EXISTS  C:\Users\<user>\.claude.json
+--- .claude top level ---
+  .last-cleanup 24
+  .last-update-result.json 162
+  backups dir
+  cache dir
+  downloads dir
+  file-history dir
+  history.jsonl 259423
+  paste-cache dir
+  plugins dir
+  projects dir
+  session-env dir
+  sessions dir
+  settings.json 1146
+  settings.local.json 170
+  shell-snapshots dir
+  skills dir
+  telemetry dir

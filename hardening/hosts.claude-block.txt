@@ -1,0 +1,3 @@
+# Claude Code (测试机): block Anthropic first-party API host; model traffic uses ccr gateway http://gateway.local:3456
+127.0.0.1 api.anthropic.com
+::1 api.anthropic.com

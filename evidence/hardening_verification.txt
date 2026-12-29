@@ -1,0 +1,33 @@
+Hardening verification (2026-12-29) — no token/API key/userID/session values printed
+=== settings.json ===
+old top-level keys preserved (except env): True
+old env keys preserved: True
+added env keys: ['DISABLE_TELEMETRY', 'DO_NOT_TRACK', 'CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC', 'DISABLE_GROWTHBOOK', 'DISABLE_ERROR_REPORTING']
+added env values: {'DISABLE_TELEMETRY': '1', 'DO_NOT_TRACK': '1', 'CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC': '1', 'DISABLE_GROWTHBOOK': '1', 'DISABLE_ERROR_REPORTING': '1'}
+skipWebFetchPreflight: True
+settings size before/after: 1146 / 992
+
+=== hosts ===
+hosts_apply.log: hosts_applied 2026-12-29T08:21:50.1637433+08:00 need4=True need6=True
+api.anthropic.com getaddrinfo: [('127.0.0.1', 443), ('::1', 443)]
+curl api.anthropic.com: rc=7 out='HTTP 000' err='curl: (7) Failed to connect to api.anthropic.com:443 after 3 ms: Could not connect to server'
+hosts tail: [pre-existing entries omitted]
+
+=== applied config (settings env only) — isolated runs ===
+--- applied_config_proxy
+  CONNECT targets: []
+  1 POST gateway.local/v1/messages?beta=true -> HTTP/1.1 200 OK req=56703
+  result='OK' is_error=False
+--- applied_config_direct
+  CONNECT targets: []
+  result='OK' is_error=False
+
+=== strip proxy (optional ccr front layer) ===
+log: {"ts": 1798504128.0565977, "method": "POST", "path": "/v1/messages?beta=true", "status": 200, "orig_len": 58048, "sent_len": 57116, "info": {"meta_user_id_removed": true, "metadata_removed": true, "cwd_lines": 1, "git_flag_lines": 1, "git_reminders": 1, "text_blocks_changed": 2, "had_cwd_before": true, "has_cwd_after": false, "has_gitStatus_after": false}}
+last_sanitized_request: keys=['model', 'messages', 'system', 'tools', 'max_tokens', 'thinking', 'context_management', 'safeguards', 'output_config', 'stream']; metadata_present=False; has Primary_working_directory=False; has Is_a_git_repository=False; has #gitStatus=False; has Recent_commits=False
+strip run result='OK'
+
+=== caveats ===
+- hosts block alone does not affect upgrade (downloads.claude.ai / releases.claude.com; claude update uses downloads.claude.ai)
+- but settings env CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1 disables auto-updates per binary string (manual claude update still uses downloads.claude.ai)
+- skipWebFetchPreflight=true set to skip WebFetch domain preflight against api.anthropic.com

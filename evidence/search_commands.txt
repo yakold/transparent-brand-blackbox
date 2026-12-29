@@ -1,0 +1,32 @@
+# 本次只读分析使用的命令/脚本（摘要）
+# 1) 版本（唯一执行的 claude 命令；无网络会话）
+C:/Users/<user>/.local/bin/claude.exe --version   -> "2.1.358 (Claude Code)"
+# 2) 目标大小 / SHA-256
+cd C:/Users/<user>/.local/bin && sha256sum claude.exe && stat -c '%s %n' claude.exe
+# 3) 目录盘点（Desktop / npm / .claude）
+ls -d ...AnthropicClaude ...  # 见 target_inventory.txt 结果
+npm root -g
+ls C:/Users/<user>/.claude
+# 4) 二进制字符串/关键字扫描（Python 3.14，只读）
+python evidence/extract_evidence.py inventory > target_inventory.txt
+python evidence/extract_evidence.py keywords  > keyword_hits.txt
+python evidence/extract_evidence.py contexts  > key_contexts.txt
+python evidence/extract_evidence.py config    > config_inventory.txt
+python evidence/extract_evidence.py telemetry > telemetry_queue_summary.txt
+# 另：多次 Python data.find(kw, ...) 与 data[i-200:i+500] 上下文打印；以及 pefile 查看 PE 节区
+# 5) 本地配置/失败队列（仅读；Python json；不打印 token/ID 值）
+# .claude.json 顶层字段与计数；settings.json 键名；telemetry/1p_failed_events.*.json 事件名与键
+# 6) 对照报告读取（仅读取公开 README，未上传任何数据）
+# https://github.com/LiteLoaderCC/claude-risk-control-report
+
+
+# 7) 实机抓包（用户补充授权，2026-12-29）
+# 本地 MITM 代理: python live\proxy.py 18899  (监听 127.0.0.1:18899; CA live\certs\ca.crt)
+# 每次运行: claude.exe -p "Reply with exactly: OK" --output-format json
+#   env: CLAUDE_CONFIG_DIR/HOME/USERPROFILE 指向 live\... 隔离目录
+#        HTTP_PROXY/HTTPS_PROXY/ALL_PROXY=http://127.0.0.1:18899
+#        NO_PROXY=空; NODE_EXTRA_CA_CERTS=live\certs\ca.crt
+# 运行的开关实验: baseline(未设); DISABLE_TELEMETRY=0; DO_NOT_TRACK=0; DO_NOT_TRACK=1;
+#   DISABLE_GROWTHBOOK=0; DISABLE_GROWTHBOOK=1; CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=0;
+#   baseline_git(work_git 仓库); baseline_git_rich(增加 nix/bazel/xcode/npm 标记)
+# 原始请求体/响应体在 live\capture\bodies\；脱敏摘要见 live_capture_summary.txt

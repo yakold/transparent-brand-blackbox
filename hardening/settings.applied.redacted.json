@@ -1,0 +1,31 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://gateway.local:3456",
+    "ANTHROPIC_API_KEY": "<redacted>",
+    "ANTHROPIC_MODEL": "deepseek-v4.1-flash",
+    "ANTHROPIC_SMALL_FAST_MODEL": "deepseek-v4.1-flash",
+    "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "1048576",
+    "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "262144",
+    "MAX_THINKING_TOKENS": "31999",
+    "API_TIMEOUT_MS": "1200000",
+    "CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS": "1200000",
+    "CLAUDE_STREAM_IDLE_TIMEOUT_MS": "1800000",
+    "DISABLE_TELEMETRY": "1",
+    "DO_NOT_TRACK": "1",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "DISABLE_GROWTHBOOK": "1",
+    "DISABLE_ERROR_REPORTING": "1"
+  },
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch",
+      "mcp__ddg-search__search",
+      "mcp__ddg-search__fetch_content"
+    ],
+    "defaultMode": "auto"
+  },
+  "autoUpdatesChannel": "latest",
+  "theme": "light",
+  "skipWebFetchPreflight": true
+}

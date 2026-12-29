@@ -1,0 +1,20 @@
+.claude.json top keys: ['numStartups', 'installMethod', 'autoUpdates', 'hasSeenTasksHint', 'customApiKeyResponses', 'tipsHistory', 'promptQueueUseCount', 'cachedFeatureFlags', 'cachedGrowthBookFeatures', 'firstStartTime', 'firstStartVersion', 'machineID', 'opusProMigrationComplete', 'sonnet1m45MigrationComplete', 'seenNotifications', 'hasResetAutoModeOptInForDefaultOffer', 'migrationVersion', 'userID', 'autoUpdatesProtectedForNative', 'changelogLastFetched', 'pluginUsage', 'cachedExperimentFeatures', 'cachedExperimentData', 'cachedGrowthBookFeaturesAt', 'hasCompletedOnboarding', 'lastOnboardingVersion', 'lastClawdEntranceVersion', 'lastReleaseNotesSeen', 'hasSeenAutoDefaultNotice', 'projects', 'closedIssuesLastChecked', 'officialMarketplaceAutoInstallAttempted', 'officialMarketplaceAutoInstalled', 'tipLifetimeShownCounts', 'tipsHistoryByCommand', 'autoModeClassifierBillingNoticeAcknowledgedAt', 'lastPlanModeUse', 'hasSeenAutoModeOutsideReadPrompt', 'skillUsage', 'hasSeenAutoModeEntryWarning', 'autoModeEnvSetup', 'mcpServers', 'promptSuggestionUnusedStreak', 'gitForWindowsLauncher', 'cachedFeatureFlagsAt', 'cachedFeatureFlagsWithoutPlanAt', 'versionBeforeUpdate']
+size 252890
+userID type str len 64 hex64 True
+machineID type str len 64 hex64 True
+cachedFeatureFlags dict len 1979 sample keys ['bot_protected_tengu_compressed_zephyr', 'bot_protected_tengu_concurrent_pinwheel', 'bot_protected_tengu_distributed_sketch', 'bot_protected_tengu_ethereal_honey', 'bot_protected_tengu_flickering_prism']
+cachedGrowthBookFeatures dict len 1979 sample keys ['bot_protected_tengu_compressed_zephyr', 'bot_protected_tengu_concurrent_pinwheel', 'bot_protected_tengu_distributed_sketch', 'bot_protected_tengu_ethereal_honey', 'bot_protected_tengu_flickering_prism']
+cachedExperimentData dict len 1 sample keys ['tengu_robust_treehouse']
+has oauthAccount: False | has accountUuid: False
+mcpServers names: ['ddg-search']
+projects count 1
+ project C:/Users/<user> keys sample ['allowedTools', 'mcpContextUris', 'mcpServers', 'enabledMcpjsonServers', 'disabledMcpjsonServers', 'hasTrustDialogAccepted', 'hasClaudeMdExternalIncludesApproved', 'hasClaudeMdExternalIncludesWarningShown', 'lastGracefulShutdown', 'lastVersionBase', 'lastCost', 'lastAPIDuration']
+=== settings.json size 1146
+  env dict keys: ['ANTHROPIC_BASE_URL', 'ANTHROPIC_API_KEY', 'ANTHROPIC_MODEL', 'ANTHROPIC_SMALL_FAST_MODEL', 'CLAUDE_CODE_MAX_CONTEXT_TOKENS', 'CLAUDE_CODE_AUTO_COMPACT_WINDOW', 'MAX_THINKING_TOKENS', 'API_TIMEOUT_MS', 'CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS', 'CLAUDE_STREAM_IDLE_TIMEOUT_MS']
+  permissions dict keys: ['allow', 'defaultMode']
+  autoUpdatesChannel str
+  theme str
+  ANTHROPIC_BASE_URL scheme/host/port: http gateway.local 3456 userinfo: False
+  env key names: ['ANTHROPIC_BASE_URL', 'ANTHROPIC_API_KEY', 'ANTHROPIC_MODEL', 'ANTHROPIC_SMALL_FAST_MODEL', 'CLAUDE_CODE_MAX_CONTEXT_TOKENS', 'CLAUDE_CODE_AUTO_COMPACT_WINDOW', 'MAX_THINKING_TOKENS', 'API_TIMEOUT_MS', 'CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS', 'CLAUDE_STREAM_IDLE_TIMEOUT_MS']
+=== settings.local.json size 170
+  permissions dict keys: ['allow']

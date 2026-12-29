@@ -1,0 +1,177 @@
+umber-finch                                   total=    0 table=    0 offsets=[]
+umberFinch                                    total=    0 table=    0 offsets=[]
+UmberFinch                                    total=    0 table=    0 offsets=[]
+Finch                                         total=    0 table=    0 offsets=[]
+Umber                                         total=    0 table=    0 offsets=[]
+device_check_token                            total=    0 table=    0 offsets=[]
+device_check                                  total=    4 table=    2 offsets=[106633653, 107707945, 321431129, 321481335]
+    ctx@106633653: 'asDeclarationsremovableFromisForAddisForRemovewakeup_promptwakeup_sourceplan_contentremote_tool_gatedevice_check_unavailablewithholdTrustedDeviceTokendownSincefailingDialsfailedRefreshesrefusedFreshDeviceTokenservesSessionliveOnlyRequestIdslastHealthyAtkeepRediallingissuedRequest'
+deviceCheck                                   total=    0 table=    0 offsets=[]
+heavy-work-worker                             total=    0 table=    0 offsets=[]
+sendUmberFinch                                total=    0 table=    0 offsets=[]
+umberFinchAsk                                 total=    0 table=    0 offsets=[]
+grant                                         total=  674 table=  357 offsets=[43738892, 50417222, 50507854, 50805034, 64710377, 70004864, 70005091, 70005109, 70007379, 70042512]
+    ctx@105569947: 'y_anthropicArtifactCommentsbynot_logged_inSpread_types_may_only_be_created_from_object_typesprofile_grant_blocked_by_sessionnotice_on_slideslocal vartmpoptsync copiesrelease noteremoval noteresumed intoFIRST_PARTY_AUTH_REJECTEDERR_MODULE_NOT_FOUNDCLI_OWNED_BEARER_REJECTEDERR_HTTP'
+wasm                                          total=  185 table=   31 offsets=[16214550, 17641363, 28858268, 28858306, 28859470, 43822049, 44423084, 44424690, 60571447, 64255165]
+    ctx@105584026: '-M4xxteammateStatusSignature#f$hhsource_revision_stale_on_remote_errorshowExpandedTodosdelete_asset.wasmpolicy-limitscachedExtraUsageDisabledReasonworktreeWaysBacklastSessionMetricsstartupModeDecidedByProactivityLevelmemoryMoveLongerWaitsModel & outputXExitWorktreepodspeclatex_ma'
+device_id                                     total=    8 table=    8 offsets=[105580471, 105923582, 106782278, 106821463, 106966408, 106969168, 108117102, 111153753]
+    ctx@105580471: 'nusedLimitResetStatusCachesubscriptionNoticeCount#hs\x00compile with no import() hookno_listadocbridge_device_idAuto_discovery_for_typings_is_enabled_in_project_0_Running_extra_resolution_pass_for_module_1_using_cache_location_2read_assethamlhas_dockerfilecopy_filelogin_replaces_org'
+account_uuid                                  total=    3 table=    2 offsets=[105584248, 106813419, 117178440]
+    ctx@105584248: 'yMoveLongerWaitsModel & outputXExitWorktreepodspeclatex_mathsumenv_token_only--exclude-standarduser.account_uuid.tsveditorModetomldevIntentsDetectedmemoryMoveWaitagent_namerscmrefused.windows_policy.registry_unanswereddefaultViewZprojects-relayreadGuestStealMstriple_clickexsfeedb'
+accountUuid                                   total=    2 table=    1 offsets=[105665457, 117121939]
+    ctx@105665457: 'eyDetailshmac_sha384plainHashOfsetDefaultCACertificateshandlersChangedBASE_API_URL\x00SCOPES_CLEARED_BYaccountUuid#vjglPYTHONNOUSERSITEPYTHONSAFEPATHskipApiKeyHelpercascadeStopExemptionsabsentAtallowedSourcesprojectOnlyTightensmanagedStandsAlonesettingsFoldersisJudgingTheMaskisAsked'
+oauthAccount                                  total=    3 table=    3 offsets=[105588143, 111032775, 115731301]
+    ctx@105588143: 'tGetConfigOutcomesetInsideParseErrorTelemetrysetStartupParseErrorBackupPathleaveUnparseableFileAloneoauthAccountprofileFetchedAtSpecify_the_maximum_folder_depth_used_for_checking_JavaScript_files_from_node_modules_Only_applicable_with_allowJsautoUpdaterStatusshowSpinnerTreemtimeM'
+user_id                                       total=   12 table=    9 offsets=[105823722, 105844935, 106857181, 106864303, 106899096, 108432281, 109327714, 111260321, 112322110, 116448105]
+    ctx@105823722: '1hscopeRefusedtoolProvenanceServerUrlRefuseddropBetasincludeFirstPartyBetasanthropic_betaclaude_tag_user_idprogram_use_case_idautoModeActivebuildVersionprefixBreakHashhashedPrefixextraBodyHashmsg0ShapeperToolHashesanyDeferLoadingperBlockHashesdiffedAgainstbaselineHashSourceis1hCa'
+machineID                                     total=    1 table=    1 offsets=[105664163]
+    ctx@105664163: 'asedorgPinLookUpsfetchSettledResolveoauth_no_inference_scopeskipBaseUrlCheckinitializeLoadingPromisemachineIDsetGeneratedMachineIDhasCompletedOnboardingisMediaUpsaveGlobalConfigapplyOptimisticfirstStartVersionprideFlagfleetViewPeakConcurrentspeculationEnabledopus1mMergeNoticeSeen'
+userID                                        total=    1 table=    1 offsets=[105729705]
+    ctx@105729705: 'set_to_esnext_node18_node20_nodenext_or_preserveenvironmentIdsrunnerIdemailAddresssetGeneratedUserIDuserIDactccr:pool_idlocked_account_emailseatTiertarget_session_attrsworkflowNameworkflowRunId_spanContexteventLoggerOwnergetRoadisWatchedMissingFileisIdleCompactLinewindowCloseCaus'
+setGeneratedMachineID                         total=    1 table=    1 offsets=[105664172]
+    ctx@105664172: 'nLookUpsfetchSettledResolveoauth_no_inference_scopeskipBaseUrlCheckinitializeLoadingPromisemachineIDsetGeneratedMachineIDhasCompletedOnboardingisMediaUpsaveGlobalConfigapplyOptimisticfirstStartVersionprideFlagfleetViewPeakConcurrentspeculationEnabledopus1mMergeNoticeSeenCountvoic'
+setGeneratedUserID                            total=    1 table=    1 offsets=[105729687]
+    ctx@105729687: '_module_option_is_set_to_esnext_node18_node20_nodenext_or_preserveenvironmentIdsrunnerIdemailAddresssetGeneratedUserIDuserIDactccr:pool_idlocked_account_emailseatTiertarget_session_attrsworkflowNameworkflowRunId_spanContexteventLoggerOwnergetRoadisWatchedMissingFileisIdleCompactL'
+MachineGuid                                   total=    1 table=    1 offsets=[112934727]
+    ctx@112934727: 'shutdown BigQuery metrics export still in flight at the shutdown budget (Exporter has been shut downMachineGuid^(no_)?grpc_proxy$http_retries_exhausted is failing: The TLS certificate from it or a proxy Ask whoever runs that server to check its certificate chain.OpenTelemetry exp'
+Cryptography                                  total=    2 table=    2 offsets=[108017056, 112349948]
+    ctx@108017056: 'eckremote_tools_host_inventorypermission_web_fetch_ask_skippedHKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Cryptography3gpAsciiDocmcp_awaited_dial_head_startActionScripttools_added_when_neededtengu_wondrous_tulipapi_tools_used_mcp_markbackground_asks_in_turnbrowser_press_keyvpkorganizat'
+/etc/machine-id                               total=    1 table=    1 offsets=[109167000]
+    ctx@109167000: 'backs\\").CreationDate.Ticks"[DateTimeOffset]::new((Get-CimInstance Win32_Process -Filter "ProcessId=/etc/machine-id/proc/self/ns/pid:win32:x64:tengu_amber_sluicenone_yettengu_gleaming_pinwheelsandbox-held: hit ENFILE (system fd-table full); skippinggetProjectDirsUpToHome: stat " '
+/sys/hypervisor/uuid                          total=    1 table=    1 offsets=[109826281]
+    ctx@109826281: "nicode (lone surrogates); the API may refuse it (tengu_tingly_fluteanthropic-routing-hint/.dockerenv/sys/hypervisor/uuid^(ID|VERSION_ID)=(.*)$a link stands where none wasa plugin's own call holds an input that cannot be compared value for value, so it reads as rewritten beneath: "
+hypervisorUuid                                total=    1 table=    1 offsets=[105874976]
+    ctx@105874976: 'ributesapiRequestHeadersgetAttributesrequestRemoteEvalsendStockfetchSignedOutValuesfetchForClientgcphypervisorUuidgetWslVersionunmarkedReceiptRefetchedoauthOrgFromBackgroundSnapshotreleaseLoadingPromisepushurlnul_byte--verify--hashmemoryReadingAtMsconstrainedMemorymemPeaksprevWal'
+getWslVersion                                 total=    1 table=    1 offsets=[105874990]
+    ctx@105874990: 'estHeadersgetAttributesrequestRemoteEvalsendStockfetchSignedOutValuesfetchForClientgcphypervisorUuidgetWslVersionunmarkedReceiptRefetchedoauthOrgFromBackgroundSnapshotreleaseLoadingPromisepushurlnul_byte--verify--hashmemoryReadingAtMsconstrainedMemorymemPeaksprevWallTimeMsheapTot'
+TrustedDeviceToken                            total=    5 table=    5 offsets=[106225399, 106633685, 106634021, 106634045, 106634070]
+    ctx@106225399: 'hub_saml_sso_requiredgithub_idp_conditional_accessgithub_ip_allowlistappInstalledis_authenticatedgetTrustedDeviceTokenslackPermalinksenderKindbodyDroppedAtIngestslack_permalinksender_displayconfirmChangedconfirmedUnchangedRecentlyownerVerifiedno_bridgebase_url_overridetraffic_dis'
+trusted-device                                total=   42 table=   34 offsets=[106275406, 108232721, 108616138, 108725673, 108725964, 108727022, 108940333, 109367355, 109808875, 111151499]
+    ctx@106275406: 'ectedItemsisUnderAskRuleisAllowedOnceafterANoasks_after_checkshellFoundisOwnCallisGuardedunenrolled-trusted-devicetabKeyco-writtenoutside-audiencefirstTouchchangedBeforeFallbackisRateLimitedchromeFloorBlockPromptsatBlockLimitdenialNotescriptVerdictStandsreplScriptAllowedlastCheck'
+device_attestation                            total=    4 table=    4 offsets=[105844875, 105971230, 106107104, 106144582]
+    ctx@105844875: 'ngBacktestDelaypendingKillTimeoutstartCLIActivityendCLIActivityactiveTimeCounterunrecordedDeparturesdevice_attestation_credential_tagged_idclearNoSelectforward_user_identitycase_insensitive_pathsis_remote_modemcp_allow_rules_exactclassify_all_shellrule_rootsartifact_consent_holdb'
+attest_failed                                 total=    3 table=    2 offsets=[105951733, 112292548, 321432199]
+    ctx@105951733: '.onerrorregisterEnsureConnectedClientensureConnectedClientnoteAnnouncedinput_invalidaccount_mismatchattest_failedjwks_unavailabletoolCallFailureCausetag-listing-timed-outdescription_from_pagepending_permission_requestspeer_disconnectedexternal_message_resultpeer_connectedexternal'
+trusted_devices                               total=    6 table=    5 offsets=[105634828, 106106725, 106936182, 108615615, 111153381, 116301009]
+    ctx@105634828: 'angeshardwareConcurrencyhttp_errorpost_request_failedowner_unverifiedwrong_sessionfeature_disableduntrusted_devicesession_stale_reloginbad_responsedetected_originuser_message_from_humandetected_environmentstageFileDesktopBrowserDownloadsMalayalamOriyaDevanagariBengaliGurmukhiKann'
+Play Integrity                                total=    0 table=    0 offsets=[]
+PlayIntegrity                                 total=    0 table=    0 offsets=[]
+SafetyNet                                     total=    0 table=    0 offsets=[]
+AndroidKeyStore                               total=    0 table=    0 offsets=[]
+TPM                                           total=    2 table=    1 offsets=[73864304, 107989819]
+    ctx@107989819: 'ack libURLSetDriver libURLSetCustomHTTPHeaders libUrlSetExpect100 libURLSetFTPListCommand libURLSetFTPMode libURLSetFTPStopTime libURLSetStatusCallback load extension loadedExtensions multiply socket prepare process post seek rel relative read from process rename replace require '
+BitLocker                                     total=    0 table=    0 offsets=[]
+Defender                                      total=    0 table=    0 offsets=[]
+SecureBoot                                    total=    0 table=    0 offsets=[]
+SMBIOS                                        total=    0 table=    0 offsets=[]
+Win32_                                        total=    9 table=    9 offsets=[109166967, 109328811, 109331727, 110965457, 111043522, 111043574, 112373388, 112537837, 115096674]
+    ctx@109166967: 'mits is not an object; using fallbacks\\").CreationDate.Ticks"[DateTimeOffset]::new((Get-CimInstance Win32_Process -Filter "ProcessId=/etc/machine-id/proc/self/ns/pid:win32:x64:tengu_amber_sluicenone_yettengu_gleaming_pinwheelsandbox-held: hit ENFILE (system fd-table full); skippi'
+Win32_ComputerSystem                          total=    0 table=    0 offsets=[]
+Win32_BIOS                                    total=    0 table=    0 offsets=[]
+Win32_VideoController                         total=    0 table=    0 offsets=[]
+Win32_Processor                               total=    0 table=    0 offsets=[]
+GetExtendedTcpTable                           total=    0 table=    0 offsets=[]
+frida                                         total=    2 table=    0 offsets=[12079575, 70050988]
+Frida                                         total=    4 table=    0 offsets=[65116950, 86984372, 117005454, 324204086]
+MinHook                                       total=    0 table=    0 offsets=[]
+minhook                                       total=    1 table=    1 offsets=[110998119]
+    ctx@110998119: 'l MCP servers" is off for your organization; to use a server that runs on this computer, ask your adminhooks (they run commands, and Organization sign-in settings: claudeCode.settings keys with values that aren\'t valid; restrictive values applied in their place: from your organiz'
+VirtualBox                                    total=    0 table=    0 offsets=[]
+VMware                                        total=    0 table=    0 offsets=[]
+QEMU                                          total=    1 table=    0 offsets=[69564658]
+Sandboxie                                     total=    0 table=    0 offsets=[]
+Proxifier                                     total=    0 table=    0 offsets=[]
+tengu_                                        total= 5379 table= 5051 offsets=[105545196, 105570807, 105572449, 105572535, 105593868, 105597532, 105599811, 105607328, 105607622, 105607714]
+    ctx@105545196: 'atexMathkValidateObjectAllowArraynative:Bindgen:proxy_testing.bind.ts:noProxyMatchesisPromisePendingtengu_vscode_code_colorsMapModule_0_is_hidden_by_a_local_declaration_with_the_same_nameisArgumentsObjectgreen_FOR_SUBAGENTS_ONLYisWeakMapImporting_a_JSON_file_into_an_ECMAScript_mo'
+tengu_init                                    total=    1 table=    1 offsets=[108286954]
+    ctx@108286954: "sertengu_bg_pty_unavailabletengu_tool_use_successtengu_slow_prompt_hooktengu_rotunda_pennant_appliedtengu_init: reading the claimed folder's MCP servers failed (keeping the launch's): tengu_bg_proto_mismatchtengu_mcp_gmail_attachment_used_by_othertengu_streaming_partial_finalized"
+tengu_cli_flags                               total=    1 table=    1 offsets=[109072608]
+    ctx@109072608: 'ude in Chrome] Served by the remote session host over --mcp-config; not starting the built-in servertengu_cli_flags[STARTUP] Loading MCP configs...\x00E\x00r\x00r\x00o\x00r\x00:\x00 \x00-\x00-\x00w\x00a\x00t\x00c\x00h\x00-\x00a\x00r\x00t\x00i\x00f\x00a\x00c\x00t\x00 \x00i\x00s\x00 \x00n\x00o\x00t\x00 \x00a\x00v\x00a\x00i\x00l\x00a\x00b\x00l\x00e\x00 \x00i\x00n\x00 \x00s\x00e\x00s\x00s\x00i\x00o\x00n\x00s\x00 \x00a\x00t\x00t\x00a\x00c\x00h\x00e\x00d\x00 \x00t\x00o\x00 \x00a\x00'
+api.anthropic.com                             total=   23 table=   20 offsets=[107629121, 107633733, 107634753, 107840085, 107951120, 108589861, 108788892, 108788944, 108958746, 108958964]
+    ctx@107629121: 'c62a74202469d65a9e79e246f7f1b0b9db872e045f6331271c2ERR_SSL_TLSV1_ALERT_INSUFFICIENT_SECURITYhttps://api.anthropic.com/api/web/domain_info?domain=ant.dev-----BEGIN PUBLIC KEY-----\nMIIKMjALBglghkgBZQMEAxMDggohAPLVmh+4GzWDVRlsMZL0P9l/f2m2UGuvrFao\nUUGvV5KrGFzyF1Yxnex/t4GeL6hzfsGsX9tK'
+ANTHROPIC_BASE_URL                            total=   45 table=   37 offsets=[105485253, 107634005, 107963876, 108280878, 108281142, 108695935, 108833436, 108913643, 108913837, 108948260]
+    ctx@105485253: 'HUSE_STAGING_OAUTHSELF_HOSTED_RUNNER_AGENT_PROXY_URLANTHROPIC_AWS_BASE_URLANTHROPIC_AWS_WORKSPACE_IDANTHROPIC_BASE_URLANTHROPIC_BEDROCK_BASE_URLANTHROPIC_BEDROCK_MANTLE_BASE_URLANTHROPIC_BEDROCK_REGION_PREFIXANTHROPIC_BEDROCK_SERVICE_TIERANTHROPIC_FOUNDRY_BASE_URLANTHROPIC_FOUNDR'
+DISABLE_TELEMETRY                             total=    4 table=    2 offsets=[105480596, 115605244, 116675662, 118038677]
+    ctx@105480596: 'eyuser:profileuser:privacy_consents:writeuser:file_uploaduser:sessions:claude_codeuser:projects:readDISABLE_TELEMETRYDO_NOT_TRACKCLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFICLOCALAPPDATAcLRUCacheverifiedLocalXDG_CACHE_HOMEmacos_xcrun_shimwslIdentifier_expected_esModule_is_reserved_as_'
+DO_NOT_TRACK                                  total=    7 table=    3 offsets=[70247258, 105480613, 111108533, 115605265, 116675681, 117078852, 117349906]
+    ctx@105480613: 'r:privacy_consents:writeuser:file_uploaduser:sessions:claude_codeuser:projects:readDISABLE_TELEMETRYDO_NOT_TRACKCLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFICLOCALAPPDATAcLRUCacheverifiedLocalXDG_CACHE_HOMEmacos_xcrun_shimwslIdentifier_expected_esModule_is_reserved_as_an_exported_marke'
+CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC      total=   25 table=   20 offsets=[105480625, 107244692, 108613482, 108754140, 108760028, 109397242, 111421323, 112215471, 112334161, 112708848]
+    ctx@105480625: 'nsents:writeuser:file_uploaduser:sessions:claude_codeuser:projects:readDISABLE_TELEMETRYDO_NOT_TRACKCLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFICLOCALAPPDATAcLRUCacheverifiedLocalXDG_CACHE_HOMEmacos_xcrun_shimwslIdentifier_expected_esModule_is_reserved_as_an_exported_marker_when_trans'
+DISABLE_ERROR_REPORTING                       total=    1 table=    1 offsets=[105502978]
+    ctx@105502978: 'TO_COMPACTDISABLE_BRIEF_MODE_STOP_HOOKDISABLE_BUG_COMMANDDISABLE_COST_WARNINGSDISABLE_DOCTOR_COMMANDDISABLE_ERROR_REPORTINGDISABLE_EXTRA_USAGE_COMMANDDISABLE_FEEDBACK_COMMANDDISABLE_GROWTHBOOKDISABLE_INSTALL_GITHUB_APP_COMMANDDISABLE_INTERLEAVED_THINKINGDISABLE_LOGIN_COMMANDDISAB'
+DISABLE_GROWTHBOOK                            total=    1 table=    1 offsets=[105503052]
+    ctx@105503052: 'INGSDISABLE_DOCTOR_COMMANDDISABLE_ERROR_REPORTINGDISABLE_EXTRA_USAGE_COMMANDDISABLE_FEEDBACK_COMMANDDISABLE_GROWTHBOOKDISABLE_INSTALL_GITHUB_APP_COMMANDDISABLE_INTERLEAVED_THINKINGDISABLE_LOGIN_COMMANDDISABLE_LOGOUT_COMMANDDISABLE_PROMPT_CACHING_SONNETDISABLE_PROMPT_CACHING_FABLE'
+growthbook                                    total=   14 table=   13 offsets=[105524819, 105640789, 106689519, 106910976, 108971652, 109069979, 109071276, 109071773, 109075473, 109078544]
+    ctx@105524819: 'aude-vscodeclaude_in_slackremote_triggerfromEntriesrefiltered_credential_restrictionsmcp_policy_waitgrowthbook_init_mscli_prefetch_launchmodel_resolveinit_networkaction_setup_spanmods_registersetup_uds_dirinit_git_bash_probemcp_connect_connectorclient_data_and_screenssetup_uds_me'
+GrowthBook                                    total=   44 table=   43 offsets=[105572893, 105667934, 105692478, 105706045, 105933326, 106117190, 106309761, 106729504, 106745432, 108184770]
+    ctx@105572893: 'tementgit_refused_config_unreadablelastGracefulShutdownwindows-credman-with-plaintext-fallbackcachedGrowthBookFeaturesAtdeclined_unreadable_rowconvertfrom-csvfirstWeektfmemoryMoveByDefaultf90@aws-sdk/credential-provider-nodeednwoman_astronautcatlist_typesnumStartupsdisallowedTool'
+statsig                                       total=    1 table=    1 offsets=[108339992]
+    ctx@108339992: '-c3b5-51d4-8d39-46178ea9c35557897a07-045c-5615-818b-4242bb858aa8490f774d-6eec-4327-b40e-913987c1d9d0statsigdb223b6a-4540-5bc0-b69b-acd2e1fb1886complete_authenticationthe stack ran out while copying a value across the VM boundarynesting deeper than 28000 levels is not supportedlon'
+sentry                                        total=   31 table=   26 offsets=[69688993, 105554316, 105626193, 105682448, 105973214, 106177578, 106177588, 106232261, 106250658, 106259786]
+    ctx@105554316: 'ed-threshold--ipv4isolationDispatchGate.mintedReentrydisableAllHooksInCheckoutenforceAvailableModelssentryallowManagedHooksOnlySpecify_how_directories_are_watched_on_systems_that_lack_recursive_file_watching_functionality))hipaa_seen_incompleteProxy-AuthorizationERR_BAD_RESPONSEE'
+sentry.io                                     total=    3 table=    2 offsets=[110769303, 110769366, 117449749]
+    ctx@110769303: ' "none" in "algorithms" to verify unsigned tokensgithub fine-grained*.gstatic.como1158394.ingest.us.sentry.iowww.google.comsts.googleapis.comopenrouterip-literal*.sentry.ioredirector.gvt1.comwww.claudeusercontent.comlink-local or cloud-metadata addressplain http via proxyassets.c'
+datadog                                       total=   16 table=   10 offsets=[88762962, 105872720, 106927899, 107550303, 107552741, 107552801, 108042738, 108290349, 108294586, 108971679]
+    ctx@105872720: 'eginShutdownloggerBeingReplacedpeerRateWindowsinitializeDatadoglookAheadStartedunreportedGzipFailuredatadogInitializedbuiltUnredactedegressRefusedAtgetUserBuckettoSnakeCasedroppedCountappendSinceoutstandingBytesbytesQueuedbytesFlushedendStdoutOncefullyFlushedeverWrittendrainPromi'
+Datadog                                       total=    7 table=    7 offsets=[105872676, 109840045, 109840094, 109840205, 110114357, 110116781, 110118646]
+    ctx@105872676: 'faultRunspreExitFlushWaitsmayWaitMsdrainAllbeginShutdownloggerBeingReplacedpeerRateWindowsinitializeDatadoglookAheadStartedunreportedGzipFailuredatadogInitializedbuiltUnredactedegressRefusedAtgetUserBuckettoSnakeCasedroppedCountappendSinceoutstandingBytesbytesQueuedbytesFlusheden'
+datadoghq.com                                 total=    7 table=    4 offsets=[107552801, 108290349, 108294586, 108977069, 117053957, 117357822, 117523304]
+    ctx@107552801: '"https://mcp.figma.com/mcp"\n    },\n    "datadog": {\n      "type": "http",\n      "url": "https://api.datadoghq.com/mcp",\n      "headers": {\n        "DD-API-KEY": "${DATADOG_API_KEY}",\n        "DD-APPLICATION-KEY": "${DATADOG_APP_KEY}"\n      }\n    }\n  },\n  "recommendedCategories": '
+event_logging                                 total=    4 table=    3 offsets=[107634775, 108898983, 108971618, 327953344]
+    ctx@107634775: ' treat an unknown value as absent.tengu_glittery_thompsonanthropic.devhttps://api.anthropic.com/api/event_logging/v2/batchX25519MLKEM768:P-384:X25519:P-256/cookbook/claude-staging.aiERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE*.claude.com.claude.siteS\x00t\x00o\x00p\x00p\x00e\x00d\x00 \x00w\x00a\x00i\x00t\x00i\x00n\x00g\x00 \x00f\x00o\x00r'
+/api/eval                                     total=    4 table=    4 offsets=[108184826, 108185977, 109729563, 109729599]
+    ctx@108184826: 'ntal page scroll.x-bifrost-tengu_snug_wilkesGrowthBook eval-authed returned non-ok; falling back to /api/evalflagged this session. The flag was for an image.https://support.claude.com/en/articles/16049681tengu_jazzy_goblet.azuredatabricks.netx-cloud-trace-contextevent: ping\ndata:'
+/api/eval-authed/                             total=    1 table=    1 offsets=[108185977]
+    ctx@108185977: 'mate cybersecurity work.x-squid-errorx-portkey-bluecoat|symantectengu_plumb_kestrelx-accel-buffering/api/eval-authed/x-cc-original-request-idtengu_golden_canyonmessage_pdf_withdrawnfail:foundry-purpose-requestx-databricks-x-cc-thread-turn - for your toughest challengesx-litellm-v'
+metadata":{"user_id                           total=    1 table=    1 offsets=[111260309]
+    ctx@111260309: 'Request body gzip: a newly compressed block failed its checkRequest body gzip: compression stopped,"metadata":{"user_id":""},{,"messages":[],"system":no_flush_markerinflates_to_other_bytesno_usagealready_firedmcp_unauthorized_no_tokenx-ccr-tool-container-saved-filesx-ccr-tool-con'
+cc_entrypoint                                 total=    2 table=    2 offsets=[106213752, 109529830]
+    ctx@106213752: 'MovedoverrideKeyenvVarPriorityseatFreeTextuserRestprojectRestkeyCheckfallback_checkscheduled_task_idcc_entrypointgetZoneapplyResponsedropEndedZoneonMainTurnStarttakeTurnNotemarkStartNotePlacedcontinueAfterWrapUpAtauth_rejectedbannerPillPctOffmenuSuffixExtraCreditbannerPillExtraCr'
+claude-cli/2.1.358                            total=    1 table=    1 offsets=[109536001]
+    ctx@109536001: 'ClientFeature threwnamesake_startedskill_client_feature_namesake, workload/, agent-sdk/, client-app/claude-cli/2.1.358 (external, $& quiet-tiller $& note(s) dropped, the conversation was reset while it ran (remove that setting, put  characters) on its result after next(); not att'
+x-claude-code                                 total=   22 table=   21 offsets=[105572621, 105575798, 105592833, 106753726, 107595048, 107821875, 107878942, 107913507, 107953859, 108007322]
+    ctx@105572621: 'orted@types/mvtengu_feedback_survey_eventagent_classifiersandbox_host_command#sccacheReadInputTokensx-claude-code-parent-agent-identerprise MCP confignot_modifiedgroveConfigCachelibattention_budgetA_continue_statement_can_only_jump_to_a_label_of_an_enclosing_iteration_statementgi'
+X-Claude-Code-Session-Id                      total=    1 table=    1 offsets=[107774072]
+    ctx@107774072: "ssubagent_cut_copy_refetchmemory_downloadThis Claude Code cannot use the runner's model access: its X-Claude-Code-Session-Id header is missing, is the session's own id, or is not one valid id (a header sent twice counts as invalid). Use a Claude Code version that gives itself a n"
+x-claude-code-prompt-id                       total=    1 table=    1 offsets=[108007322]
+    ctx@108007322: 'ved_call_awaitedplugin_load_agents_path_failedsteward_reruntengu_attach_serve_resumebrowser_snapshotx-claude-code-prompt-idVisual Basic .NETapi_auto_default_noticeapi_midconv_cache_proxypermission_user_denyexport_file\x007"http://json-schema.org/draft-07/schema#stored_programscdx.cl'
+x-claude-code-request-class                   total=    1 table=    1 offsets=[107953859]
+    ctx@107953859: 'able_subscribeccs_subtask_by_agent_toolwasntpermission_mcp_consent_keyhybrid_host_free_form_settingsx-claude-code-request-classtengu_mellow_hollerithmodel_input_text_not_keptauth_ended_login_kept_placeauth_hybrid_sign_inmemory_folder_settlechrome_late_mcp_servermcp_question_brake'
+x-claude-code-agent-type                      total=    1 table=    1 offsets=[107913507]
+    ctx@107913507: 'term2_it2_installmemory_recall_before_requestartifact_version_readuser_delegated_session_startIRPF90x-claude-code-agent-typebg_stable_bundle_cleanupscreen-256colormcp_sdk_tools_refreshbridge_elicitation_answermode_pick_keptcom4settings_local_git_verdict_keptARM Assemblyartifact_c'
+x-claude-code-parent-agent-id                 total=    1 table=    1 offsets=[105572621]
+    ctx@105572621: 'orted@types/mvtengu_feedback_survey_eventagent_classifiersandbox_host_command#sccacheReadInputTokensx-claude-code-parent-agent-identerprise MCP confignot_modifiedgroveConfigCachelibattention_budgetA_continue_statement_can_only_jump_to_a_label_of_an_enclosing_iteration_statementgi'
+anthropic-client-platform                     total=    3 table=    2 offsets=[105825604, 108386344, 116143623]
+    ctx@105825604: 'ntidleBeforeMsuserWaitsuserTurnswithStoptakeoverForNextRunstoppedWhileWaitingwithoutStopsingleFlightanthropic-client-platformanthropic-client-versioncoworkEnrollmentrequestClassclassifierJudgesServedCallawsRegiongoogleAuthsproviderChainResolversessionTokenRefreshanother_organizat'
+anthropic-client-version                      total=    1 table=    1 offsets=[105825629]
+    ctx@105825629: 'erTurnswithStoptakeoverForNextRunstoppedWhileWaitingwithoutStopsingleFlightanthropic-client-platformanthropic-client-versioncoworkEnrollmentrequestClassclassifierJudgesServedCallawsRegiongoogleAuthsproviderChainResolversessionTokenRefreshanother_organizations_gatewayunsettledClai'
+Environment Info                              total=    1 table=    1 offsets=[112380620]
+    ctx@112380620: 'ctories:OS Version:  (not the working directory)Failed to spawn PowerShell: tengu_reactive_heron\n\n**Environment Info**\n- Platform: Primary working directory: Home directory (~): Additional working directories added:The scratchpad directory announced earlier (The scratchpad direct'
+Recent commits                                total=    4 table=    3 offsets=[113764073, 113764461, 114471661, 117478674]
+    ctx@113764073: '(staged and unstaged changes): !`git diff HEAD --`\n- Current branch: !`git branch --show-current`\n- Recent commits: !`git log --oneline -10`\nThis is the git status at the start of the conversation. Note that this status is a snapshot in time, and will not update during the conver'
+Is a git repository                           total=    1 table=    1 offsets=[112380476]
+    ctx@112380476: 'plies stay relative to the directory this session started in: put Version control system:  (branch: Is a git repository: Additional working directories:OS Version:  (not the working directory)Failed to spawn PowerShell: tengu_reactive_heron\n\n**Environment Info**\n- Platform: Prima'
+Version control system                        total=    1 table=    1 offsets=[112380442]
+    ctx@112380442: 'his directoryFile links in your replies stay relative to the directory this session started in: put Version control system:  (branch: Is a git repository: Additional working directories:OS Version:  (not the working directory)Failed to spawn PowerShell: tengu_reactive_heron\n\n**En'
+Git user                                      total=    1 table=    1 offsets=[113764492]
+    ctx@113764492: " status was taken with the repository's own git filtersgit_cmd_failedRecent commits:\nStatus:\n(clean)Git user: this session does not trust this foldergit could not say whether the start folder is inside a work tree: rev-parse work_tree_above_repository^(?:auto_prepend_file|auto_ap"
+Primary working directory                     total=    1 table=    1 offsets=[112380651]
+    ctx@112380651: 'orking directory)Failed to spawn PowerShell: tengu_reactive_heron\n\n**Environment Info**\n- Platform: Primary working directory: Home directory (~): Additional working directories added:The scratchpad directory announced earlier (The scratchpad directory announced earlier is no lon'
+Home directory                                total=    1 table=    1 offsets=[112380678]
+    ctx@112380678: 'spawn PowerShell: tengu_reactive_heron\n\n**Environment Info**\n- Platform: Primary working directory: Home directory (~): Additional working directories added:The scratchpad directory announced earlier (The scratchpad directory announced earlier is no longer available; use it no fu'
+Additional working directories                total=    3 table=    3 offsets=[112380497, 112380698, 112381120]
+    ctx@112380497: 'o the directory this session started in: put Version control system:  (branch: Is a git repository: Additional working directories:OS Version:  (not the working directory)Failed to spawn PowerShell: tengu_reactive_heron\n\n**Environment Info**\n- Platform: Primary working directory:'
+OS Version                                    total=    1 table=    1 offsets=[112380528]
+    ctx@112380528: 'arted in: put Version control system:  (branch: Is a git repository: Additional working directories:OS Version:  (not the working directory)Failed to spawn PowerShell: tengu_reactive_heron\n\n**Environment Info**\n- Platform: Primary working directory: Home directory (~): Additional'
+git_remote_url                                total=    1 table=    1 offsets=[105923598]
+    ctx@105923598: 'ent_metadata_varsattempt_count_PROTO_plugin_namegithub_event_nameclient_appselected_device_id_PROTO_git_remote_url_PROTO_rh_PROTO_head_shaclient_type_PROTO_codeexperiment_metadata_PROTO_skill_nameaccount_at_loguser_attributesvariation_idis_interactiveuser_typed_shell_dispatchhrTi'
+_PROTO_rh                                     total=    1 table=    1 offsets=[105923612]
+    ctx@105923612: 'arsattempt_count_PROTO_plugin_namegithub_event_nameclient_appselected_device_id_PROTO_git_remote_url_PROTO_rh_PROTO_head_shaclient_type_PROTO_codeexperiment_metadata_PROTO_skill_nameaccount_at_loguser_attributesvariation_idis_interactiveuser_typed_shell_dispatchhrTimeToISOStringf'
+hypervisorUuid                                total=    1 table=    1 offsets=[105874976]
+    ctx@105874976: 'ributesapiRequestHeadersgetAttributesrequestRemoteEvalsendStockfetchSignedOutValuesfetchForClientgcphypervisorUuidgetWslVersionunmarkedReceiptRefetchedoauthOrgFromBackgroundSnapshotreleaseLoadingPromisepushurlnul_byte--verify--hashmemoryReadingAtMsconstrainedMemorymemPeaksprevWal'
+/etc/machine-id                               total=    1 table=    1 offsets=[109167000]
+    ctx@109167000: 'backs\\").CreationDate.Ticks"[DateTimeOffset]::new((Get-CimInstance Win32_Process -Filter "ProcessId=/etc/machine-id/proc/self/ns/pid:win32:x64:tengu_amber_sluicenone_yettengu_gleaming_pinwheelsandbox-held: hit ENFILE (system fd-table full); skippinggetProjectDirsUpToHome: stat " '
+sandbox                                       total= 2556 table= 1718 offsets=[47342364, 47349681, 47359228, 47366284, 47399852, 47407169, 47416716, 47423772, 47430828, 47438145]
+    ctx@105536201: 'ithTargetOutsideOfTheRangekUniqueHeadersshouldUseEnvProxycanParseNODE_USE_ENV_PROXYnoDelaymaxSocketssandbox_allows_unix_socketsmaxTotalSocketsnative:Bindgen:SSLConfig.bind.ts:protocolVersionCodeturn_start_control_requests_msfreeSocketshttp://json-schema.org/schemaschedulingPolicy'
+envContext                                    total=    1 table=    1 offsets=[105874506]
+    ctx@105874506: '_status_range\x00daemon_bootedserver_reasonuncoveredTailReasonchangedFileCountclaudeCodeRemoteSessionIdenvContextuntrackedFileCountisCleanTreenodeVersionlinuxDistroInfowslVersionOfisConductorgetPackageManagersgetRuntimesdetectDeploymentEnvironmentreadLinuxDistroInforepoBranchListene'

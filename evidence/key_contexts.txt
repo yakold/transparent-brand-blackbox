@@ -1,0 +1,199 @@
+==========================================================================================
+event metadata schema (1p) offset 105923400 (0x6504348)
+ATenantsGranttransformLogsToEventsqueueFailedEventsdropInATenantscheduleBackoffRetryresetBackoffevent_metadata_varsattempt_count_PROTO_plugin_namegithub_event_nameclient_appselected_device_id_PROTO_git_remote_url_PROTO_rh_PROTO_head_shaclient_type_PROTO_codeexperiment_metadata_PROTO_skill_nameaccount_at_loguser_attributesvariation_idis_interactiveuser_typed_shell_dispatchhrTimeToISOStringfirst_event_typeprincipal_stamp_PROTO_is_clean_tree_at_startexperiment_idcore_metadatadesktop_app_versionuser_metadata_PROTO_changed_file_count_at_starthrTimeToDaterepositoryIdisClaubbitremote_control_laneisGithubActiondesktopAppVersionparent_agent_idprojects_sessionhasAttacherlinuxKernellinuxDistroVersioncc_prompt_idlinuxDistroIddispatch_entrypointgithubActionsRunnerOsbuildTimeisClaudeCodeRemoteactorIdrenderer_modeisLocalAgentModehas_attacherprocessMetricssession_kind_refusedisClaudeAiAuthclaudeCodeContainerIdgithubActionRefisClaudeCodeActionuser.subscription_typerepositoryOwnerIdisCircularBuildOrderserver_timestampswe_bench_task_idswe_bench_run_idparent_session_idadditional_metadataclient_timestampagent_sdk_versionclient_reported_authteam_nameis_running_with_bunis_claude_code_actioncoworker_typeis_claude_code_remoteis_cilast_session_version_basedeployment_environmentbuild_timeplatform_rawgithub_actions_metadatalinux_kernelclaude_code_container_idwsl_versiongithub_action_refremote_environment_typenode_versionis_conductorgithub_actions_runner_osis_claude_ai_authlinux_distro_idstarted_by_accou
+
+==========================================================================================
+GrowthBook attrs / endpoints offset 105874500 (0x64f8444)
+sionIdenvContextuntrackedFileCountisCleanTreenodeVersionlinuxDistroInfowslVersionOfisConductorgetPackageManagersgetRuntimesdetectDeploymentEnvironmentreadLinuxDistroInforepoBranchListenerscomputeDefaultBranchIfKnownAnchoredsampleChildPeaksIfDuelastPassedchildProcessescheckStagingLeaflinkResolvesscopeKindnot_a_directoryapiHostRequestHeadersgetApiHostssetPayloadgetCacheKeyAttributesapiRequestHeadersgetAttributesrequestRemoteEvalsendStockfetchSignedOutValuesfetchForClientgcphypervisorUuidgetWslVersionunmarkedReceiptRefetchedoauthOrgFromBackgroundSnapshotreleaseLoadingPromisepushurlnul_byte--verify--hashmemoryReadingAtMsconstrainedMemorymemPeaksprevWallTimeMsheapTotalprevCpuUsagearrayBuffersrendererModenative:NewCppFunction:BunProcess.cpp:Process_functionEmitHelperobservedTimestamppreprocessor_instrumentationScopeisNoteIgnoredtengu_hazy_hopperlogin_keyisAnswerTooLargedateUpdatedsavedGroupsexperimentsdrainPendingExposuresgetPayloadCodecprocessRemoteEvalPayloadsyncRemoteEvalToDiskexperimentResultholdsListedValuesavesWhatItFetchedpayloadAsSavedskipsSavingUnchangedFetchfetchesSignedOutsavesFetchedFlagspathRuleMatcheroutsideFolderGrantsNothingreplaceChatStartFolderHoldOnwasPayloadFetchedWithokFetchCountreplacedEndedLoginreinitInFlightperiodicRefreshLoopstopPeriodicRefreshfirstPayloadWaitM
+
+==========================================================================================
+request body metadata.user_id literal offset 111260200 (0x6a1b228)
+updated: Request body gzip: a newly compressed block failed its checkRequest body gzip: compression stopped,"metadata":{"user_id":""},{,"messages":[],"system":no_flush_markerinflates_to_other_bytesno_usagealready_firedmcp_unauthorized_no_tokenx-ccr-tool-container-saved-filesx-ccr-tool-container-stops-soonstarted_without_setupx-ccr-tool-container-setup-causex-ccr-tool-container-host-drainingx-ccr-tool-container-restartperModel, which is not an object keyed by model id; the plan-wide keys still applydefault_claude_max_20xtengu_hazy_horizontengu_s
+
+==========================================================================================
+attribution block cc_entrypoint offset 109529700 (0x6874a64)
+rev_msg= cc_gateway= cc_prompt_index= cc_exact_input=true; cc_scheduled_run=true;; cc_turn_index= cc_workload= cc_expect_cached=; cc_entrypoint= cc_project= cc_is_subagent=true; cch=00000; cc_prompt_id= cc_turn_origin=; cc_project_src= cc_sidecar= cc_dispatch_entrypoint=; cc_prev_turn_index= cc_prev_req= cc_prev_prompt_index= or a server-side override) may check updates less strictly than 2.1.358. Staying on 2.1.358.\^$.*+?()[]{}|/-repl_main_thre
+
+==========================================================================================
+env prompt Environment Info offset 112380350 (0x6b2c9be)
+ctoryFile links in your replies stay relative to the directory this session started in: put Version control system:  (branch: Is a git repository: Additional working directories:OS Version:  (not the working directory)Failed to spawn PowerShell: tengu_reactive_heron
+
+**Environment Info**
+- Platform: Primary working directory: Home directory (~): Additional working directories added:The scratchpad directory announced earlier (The scratchpad directory announced earlier is no longer available; use it no further.) is out of use: put no new files there. Files that you wrote there may still be at that path. To go on working with one, first copy it under the primary working directory: a tool that attaches or publishes a file may refuse the old path. was deleted (was Additional working directories removed:You are powered by the model named . The exact model ID is Assistant knowledge cutoff is CW
+
+==========================================================================================
+git context prompt offset 113764000 (0x6c7e6a0)
+s): !`git diff HEAD --`
+- Current branch: !`git branch --show-current`
+- Recent commits: !`git log --oneline -10`
+This is the git status at the start of the conversation. Note that this status is a snapshot in time, and will not update during the conversation. off, so a file it lists may be unchanged. and Git LFS's filtergit_status_completedFailed to get git status for system context: This status was taken with the repository's own git filtersgit_cmd_failedRecent commits:
+Status:
+(clean)Git user: this session does not trust this foldergit could not say whether the start folder is inside a work tree: rev-parse work_tree_above_repository^(?:auto_prepend_file|auto_append_file|include_path|extension_dir|(?:zend_)?extension|opcache\.(?:preload|file_cache)|ffi\.preload|phar\.cache_list|sendmail_path|sqlite3\.extension_dir)$work_tree_unknownthe start folder is not inside a work tree of the repo
+
+==========================================================================================
+tengu_init log message offset 108286880 (0x67453a0)
+etengu_tool_use_successtengu_slow_prompt_hooktengu_rotunda_pennant_appliedtengu_init: reading the claimed folder's MCP servers failed (keeping the launch's): tengu_bg_proto_mismatchtengu_mcp_gmail_attachment_used_by_othertengu_streaming_partial_finalizedtengu_mcp_listing_prior_rejectedtengu_mcp_m365
+
+==========================================================================================
+tengu_cli_flags offset 109072540 (0x680509c)
+ote session host over --mcp-config; not starting the built-in servertengu_cli_flags[STARTUP] Loading MCP configs...Error: --watch-artifact is not available in sessions attached to a remote environment   run 
+
+==========================================================================================
+device_check_unavailable offset 106633560 (0x65b1958)
+rationsremovableFromisForAddisForRemovewakeup_promptwakeup_sourceplan_contentremote_tool_gatedevice_check_unavailablewithholdTrustedDeviceTokendownSincefailingDialsfailedRefreshesrefusedFreshDeviceTokenservesSessionliveOnlyRequestIdslastHealthyAtkeepRediallingissuedRequestIdslastDriftCheckownRequestUuidsdriftTimercontrolOnlydialsSinceUpdriftRedialt
+
+==========================================================================================
+trusted-device messages offset 108615560 (0x6795788)
+\S]*)\)$tengu_bridge_attestation_enforce_configrequire_trusted_devicesYour organization requires Trusted Devices for Remote Control, but enrollment is temporarily disabled. Please try again later, or contact your administrator.session expired for trusted-device check   run /login to re-authenticateThis computer was enrolled as a trusted device for your account (you will also get an email). If you did not expect this, review your devices in claude.ai settings.the server requires a trusted device, and trusted-device enrollment is not turned on for this session, so this computer was not enrolled. Try again in a few minutes; if it keeps failing, contact your administratortengu_sessions_elevated_auth_disable_proactive_enro
+
+==========================================================================================
+trusted-device enrollment logs offset 111153600 (0x6a011c0)
+[trusted-device] Enrollment response missing device_token field[trusted-device] Failed to persist token: [trusted-device] Gate [trusted-device] Enrolled device_id=[trusted-device] CLAUDE_TRUSTED_DEVICE_TOKEN env var is set, skipping enrollment (env var takes precedence)[trusted-device] The sign-in ended while waiting for the host's cloud-sessions token, skipping enrollment[trusted-device] Enrollment request failed:  � Windowsbatch refused: resend it in twoA JSON-RPC 2.0 message as defined by the Model Context Protocol (request, notification, or response object).@internal A PreToolUse hook matcher's whenUnanswered (SDKHookCallbackMatcher).Opaque ids chosen by the client, one per hook function it registered for this matcher. When the hook fires the CLI sends a hook_callback control request carrying one of these ids as callback_id; the client maps it back to its function.Configuration for matching and routing hook callbacks.Initializes the
+
+==========================================================================================
+TrustedDeviceToken offset 106225340 (0x654debc)
+al_accessgithub_ip_allowlistappInstalledis_authenticatedgetTrustedDeviceTokenslackPermalinksenderKindbodyDroppedAtIngestslack_permalinksender_displayconfirmChangedconfirmedUnchangedRecentlyownerVerifiedno_bridgebase_url_overridetraffic_disabledinboxOwnerdeviceTokenprefillLengthonEpisodeEnddroppedByteskeepUpfirst_in_episodedroppingpeakQueuedBytesisByFlagsarmedResetKeysjitterMaxMsjitterMinMssleptThroughResetexecverefuseAtSpawnextraArgsfailedLinefreshIfNoTranscriptdropEnvidlePassOwedidleRescanCance
+
+==========================================================================================
+device_attestation fields offset 105844800 (0x64f1040)
+lTimeoutstartCLIActivityendCLIActivityactiveTimeCounterunrecordedDeparturesdevice_attestation_credential_tagged_idclearNoSelectforward_user_identitycase_insensitive_pathsis_remote_modemcp_allow_rules_exactclassify_all_shellrule_rootsartifact_consent_holdbackblock_reads_outside_working_directoriestrusted_directoriesisPluginEditSkipRefusedserverClassifierResultscontextWithDenyRulesCutvisibility_cachedefault_branchcache_hit_countrepliesConsentnotice_pendingCLAUDE_AI_ORIGINownPublishedSlugsreplies_declinedattestedTypeArtifactspublished_envthumbnail_namedmcpFactsOffauto_reply_swepttypeCapabilityReadsgatedThumbnailHrefsauto_reply_stoppedfilePathToSluglastPublishsendsArtifactFactsgit_refused_not_a_repositoryspawnForkFromDirectivecontentNotInModelContexttellUnsentNamedRemovalsmarkStartOnlyforgetReadInEarlierRunclient_sent_exclude_toolsisPartialViewkeepToolUsesclient_sent_clear_tool_inputspeekSwi
+
+==========================================================================================
+dd-error-tracking offset 111279180 (0x6a1fc4c)
+ent truncated by the CLI:  chars]& no usable EC P-256 keys items]dd-error-tracking: intake responded dd-error-tracking: intake failed:  (batch=dd-error-tracking: compliance verdict now blocks reporting; dropping batch=ErrorTrackingCapReached: per-process cap of cap-reached-sentinelgetExportInfoMap: cache hit hit, dropping further reports); dropping further reportsdd-error-tracking: per-process report cap reached (unnamed_cli_error in a PowerShell single-quoted string literal: it contains U+, which PowerShell's tokenizer treats as a quote delimiterpsSingleQuotedLiteral: rejected a PowerShell quote-variant codepoint (U+2018..U+201F)/ve;if($found -is [array]){exit 1}^[ \t]+.+?[ \t]+REG_(?:DWORD[ \t]+(0x[0-9a-f]
+
+==========================================================================================
+datadog URLs / error tracking offset 108294480 (0x6747150)
+o bash_programs field. The command was still blocked.tengu_ccr_init_park_reporthttps://browser-intake-us5-datadoghq.com/api/v2/logsWorkloadIdentityErrorerrorTrackingIdentifierProbeClaudeErrorclaude-code-error-trackingresource-watchdog.pidtengu_ccr_memory_watchdogDisk space is low: com.anthropic/artifactFacts__SYSTEM_PROMPT_STATIC_BREAKPOINT__
+
+Leave the user's saved memory out of every section of the summary: nothing from a <user_memory_snapshot> block (profile, preferences, file list), an attached memory file or a memory tool's result, and no copy of these from an earlier summary. That holds for stored preferences too, such as spelling, units, formats or sign-offs: do not list them, turn them into style notes or next steps, or say whether they were followed. For a memory file that a tool 
+
+==========================================================================================
+event_logging batch URL offset 107634700 (0x66a600c)
+s absent.tengu_glittery_thompsonanthropic.devhttps://api.anthropic.com/api/event_logging/v2/batchX25519MLKEM768:P-384:X25519:P-256/cookbook/claude-staging.aiERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE*.claude.com.claude.siteStopped waiting for the session   the command may still finish therewalked:root:CLAUDE_CODE_FOUND_REPOSITORY_GITbot_protected_tengu_crystalline_harpDYLD_VERSIONED_LIBRARY_PATHOPENSSL_ENGINES^(?:LOCPATH|MUSL_LOCPATH
+
+==========================================================================================
+GrowthBook fallback /api/eval offset 109729480 (0x68a56c8)
+gmcp runtime arm: v2 (source: GrowthBook eval-authed fetch threw; falling back to /api/evaltengu_gb_eval_authed_enable/api/eval/Feature flags: no request on a third-party providerflag_clientaws-lambdadigitalocean-app-platformAWS_ECS_EC2fly.iodaytonadevpod.netlify/config.jsongitpodgcp-cloud-rununknown-win32azure-app-servicedeno-deployaarch64-unknown-linux-musl.circlecicloudflare-pagesgcp-cloud-workstationsazure-functionsaws-fargateaws-ecsaws-cloud9huggingface-spacesondigitalocean.appAWS_ECS_FARG
+
+==========================================================================================
+GrowthBook /api/eval-authed offset 108184750 (0x672c4ae)
+st-tengu_snug_wilkesGrowthBook eval-authed returned non-ok; falling back to /api/evalflagged this session. The flag was for an image.https://support.claude.com/en/articles/16049681tengu_jazzy_goblet.azuredatabricks.netx-cloud-trace-contextevent: ping
+data: {"type": "ping"}
+
+x-claude-code-managed-settings-checksum^(?:authorization|proxy-authorization|cookie|set-cookie|token|secret|password|api-key|x-api-key|x-auth-token|x-amz-security-token|x-goog-api-key|ocp-apim-subscription-key|x-subscription-token|private-token|x-functions-key|x-honeycomb-te
+
+==========================================================================================
+GrowthBook Cloud error ctx offset 109728550 (0x68a5326)
+ped: skipAuth config, trust not established, endpoint not first-party https, no-profile lane closed, or OAuth token expiredCannot use remoteEval on GrowthBook CloudGrowthBook pre-init OAuth refreshgrowthbook.io), continuing without authMissing clientKeyno-credentialGrowthBook: pre-init OAuth refresh failed (GrowthBook: token-refresh check (credentials store: tengu_agile_gladeLogs are paused for  and dropped until then: DNS gives no address for the logs hostno_clear_answername_found: that takes git 2.38 or newer (git version shows yours), two branches with a commit in common, and under 20 secondsthe task's MCP server asks for a sign-in, and none has been accepted for 5 minutesenv_v1_compatThe v1 MCP client was selected, but this build has only the v2 client. It uses the older handshake and 
+
+==========================================================================================
+env var list DISABLE_TELEMETRY etc offset 105480450 (0x6498102)
+r:inferenceuser:projects:writeorg:create_api_keyuser:profileuser:privacy_consents:writeuser:file_uploaduser:sessions:claude_codeuser:projects:readDISABLE_TELEMETRYDO_NOT_TRACKCLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFICLOCALAPPDATAcLRUCacheverifiedLocalXDG_CACHE_HOMEmacos_xcrun_shimwslIdentifier_expected_esModule_is_reserved_as_an_exported_marker_when_transforming_ECMAScript_modulesandroidstudioaquariusriderx64multisession_poll_interval_ms_partial_capacitygatewayKeepsOrganizationSettingsapiKeyHelper
+
+==========================================================================================
+DISABLE_TELEMETRY feature-flag eval off offset 115605150 (0x6e3fe9e)
+t: the version such sessions require cannot be received while feature-flag evaluation is off (DISABLE_TELEMETRY or DO_NOT_TRACK is set).) cannot take a session started remotely on it: the version such sessions require has not been received from the server.This computer's Claude Code () cannot take a session started remotely on it: the version such sessions require could not be read.). Run `claude update` to update.) 
+
+==========================================================================================
+telemetry needs on message offset 116675520 (0x6f453c0)
+es couldn't be read. Run the same line in a terminal and press r.Remote control could not be started from here.This needs telemetry on. Unset DISABLE_TELEMETRY, DO_NOT_TRACK and CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC in your shell and settings. code can save anywhere is out. It's installing in the background, and the next start will use it.It does not run in the background he
+
+==========================================================================================
+DISABLE_ERROR_REPORTING/GROWTHBOOK list offset 105502880 (0x649d8a0)
+_COMPACTDISABLE_BRIEF_MODE_STOP_HOOKDISABLE_BUG_COMMANDDISABLE_COST_WARNINGSDISABLE_DOCTOR_COMMANDDISABLE_ERROR_REPORTINGDISABLE_EXTRA_USAGE_COMMANDDISABLE_FEEDBACK_COMMANDDISABLE_GROWTHBOOKDISABLE_INSTALL_GITHUB_APP_COMMANDDISABLE_INTERLEAVED_THINKINGDISABLE_LOGIN_COMMANDDISABLE_LOGOUT_COMMANDDISABLE_PROMPT_CACHING_SONNETDISABLE_PROMPT_CACHING_FABLEDISABLE_PROMPT_CACHING_HAIKUDISABLE_PROMPT_CACHING_MYTHOSDISABLE_PROMPT_CACHING_OPUSDISABLE_UPDATESDISABLE_UPGRADE_COMMANDEMBEDDED_SEARCH_TOOLSENABL
+
+==========================================================================================
+machineID / setGeneratedMachineID offset 105664050 (0x64c4e32)
+dbackstopReleasedorgPinLookUpsfetchSettledResolveoauth_no_inference_scopeskipBaseUrlCheckinitializeLoadingPromisemachineIDsetGeneratedMachineIDhasCompletedOnboardingisMediaUpsaveGlobalConfigapplyOptimisticfirstStartVersionprideFlagfleetViewPeakConcurrentspeculationEnabledopus1mMergeNoticeSeenCountvoiceNoticeSeenCountpromoStartupStatusCachehasSeenUltraplanTermsautoModeOptInDismissedroutineFiredWatermarkreplaced_mtime_age_sbootPhaseStillOpenbeginPendingWrite#L7tdfindChildEnvFro
+
+==========================================================================================
+userID / setGeneratedUserID offset 105729620 (0x64d4e54)
+ode18_node20_nodenext_or_preserveenvironmentIdsrunnerIdemailAddresssetGeneratedUserIDuserIDactccr:pool_idlocked_account_emailseatTiertarget_session_attrsworkflowNameworkflowRunId_spanContexteventLoggerOwnergetRoadisWatchedMissingFileisIdleCompactLinewindowCloseCausehooksRespawnsraiserRanksother_hook_ask_outranks_hostisPersonsMessageToHoldtraceFlagsspanIdtraceIdbufferPendingEventsetPidFileWriteChainisTooLateToOffercanFollowMemoryMoveterminalUnwatchedofferToFollowsetRegisteredN
+
+==========================================================================================
+account_uuid contexts offset 105584150 (0x64b1616)
+oveLongerWaitsModel & outputXExitWorktreepodspeclatex_mathsumenv_token_only--exclude-standarduser.account_uuid.tsveditorModetomldevIntentsDetectedmemoryMoveWaitagent_namerscmrefused.windows_policy.registry_unanswereddefaultViewZprojects-relayreadGuestStealMstriple_clickexsfeedbackRefusedByServerreply_commentkeepAliveSupportupdateHttpClientConfigstreamCollectorhttpHandlerConfigsHttpResponseisInstanceOfExpressionHttpRequestcloneRootViewTransitionC
+
+==========================================================================================
+accountUuid offset 105665350 (0x64c5346)
+metricKeyDetailshmac_sha384plainHashOfsetDefaultCACertificateshandlersChangedBASE_API_URLSCOPES_CLEARED_BYaccountUuid#vjglPYTHONNOUSERSITEPYTHONSAFEPATHskipApiKeyHelpercascadeStopExemptionsabsentAtallowedSourcesprojectOnlyTightensmanagedStandsAlonesettingsFoldersisJudgingTheMaskisAskedIfItReportsFocusexemptReasonsrefuseNotEntitledhostTokensgraceTtlHourshostVerdictserverErrorSt
+
+==========================================================================================
+oauthAccount offset 105588050 (0x64b2552)
+figOutcomesetInsideParseErrorTelemetrysetStartupParseErrorBackupPathleaveUnparseableFileAloneoauthAccountprofileFetchedAtSpecify_the_maximum_folder_depth_used_for_checking_JavaScript_files_from_node_modules_Only_applicable_with_allowJsautoUpdaterStatusshowSpinnerTreemtimeMsByFileglobal_configsetFreshnessEventWatchsetFreshnessWatcherStartedtochildSessionsOfferedfileURLToPathBuff
+
+==========================================================================================
+HKLM Cryptography offset 108016950 (0x6703536)
+ner_checkremote_tools_host_inventorypermission_web_fetch_ask_skippedHKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Cryptography3gpAsciiDocmcp_awaited_dial_head_startActionScripttools_added_when_neededtengu_wondrous_tulipapi_tools_used_mcp_markbackground_asks_in_turnbrowser_press_keyvpkorganization_disabledhatingplugin_directory_collect_after_passartifact_cowritten_consentartifact_live_subscribeReasonMLmcp_connector_file_uploa
+
+==========================================================================================
+MachineGuid context offset 112934700 (0x6bb3f2c)
+Exporter has been shut downMachineGuid^(no_)?grpc_proxy$http_retries_exhausted is failing: The TLS certificate from it or a proxy Ask whoever runs that server to check its certificate chain.OpenTelemetry export to the collector in Have that server send its full chain, or get its root from your CA team and, if you trust it, add it to the NODE_EXTRA_CA_CERTS file. If it is there, see the start-up warning or the debug l
+
+==========================================================================================
+Get-CimInstance Win32_Process + /etc/machine-id offset 109166850 (0x681c102)
+gu_harbor_kite_limits is not an object; using fallbacks\").CreationDate.Ticks"[DateTimeOffset]::new((Get-CimInstance Win32_Process -Filter "ProcessId=/etc/machine-id/proc/self/ns/pid:win32:x64:tengu_amber_sluicenone_yettengu_gleaming_pinwheelsandbox-held: hit ENFILE (system fd-table full); skippinggetProjectDirsUpToHome: stat " must have a literal origin with an allowlisted scheme (e.g. https://host/...); skippingtengu_workflows_enableddynamic workflows are disabled for this session (org policy `allow_workflows`).tengu_swift_slothmemory-types) would override project_dir_walk_failedis being sto
+
+==========================================================================================
+process tree PowerShell offset 109331650 (0x68444c2)
+e-PathType-Definition/X-NoQualifier; $i++) {
+        $proc = Get-CimInstance Win32_Process -Filter "ProcessId=$currentPid" -ErrorAction SilentlyContinue
+        if (-not $proc -or -not $proc.ParentProcessId -or $proc.ParentProcessId -eq 0) { break }
+        $currentPid = $proc.ParentProcessId
+        $ancestors += $currentPid
+      }
+      $ancestors -join ','
+    -AsStringinstall-script-skippedsave-scriptwmic.exeimport-modulesave-moduleupdate-moduleset-variableinstall-modulenew-aliasnew-variableset-aliasac asnp cat cd CFS chdir clc clear clhy cli clp cls clv cnsn compare copy cp cpi cpp curl cvpa dbp del diff dir dnsn ebp echo|0 epal epcsv e
+
+==========================================================================================
+sentry host allowlist offset 110769200 (0x69a3430)
+ify "none" in "algorithms" to verify unsigned tokensgithub fine-grained*.gstatic.como1158394.ingest.us.sentry.iowww.google.comsts.googleapis.comopenrouterip-literal*.sentry.ioredirector.gvt1.comwww.claudeusercontent.comlink-local or cloud-metadata addressplain http via proxyassets.claude.aiCheck for updates on releases.claude.comslack bot`*`, `localhost`, `host[:port]`, or `*.host[:port]` (port 1-65535; no port on bare `*`; no scheme, path, or IPv6 literal)*.gvt1.com(?<![A-Za-z0-9_])(?=[A-Za-z0-
+
+==========================================================================================
+statsig lone hit offset 108339900 (0x67522bc)
+d4-8d39-46178ea9c35557897a07-045c-5615-818b-4242bb858aa8490f774d-6eec-4327-b40e-913987c1d9d0statsigdb223b6a-4540-5bc0-b69b-acd2e1fb1886complete_authenticationthe stack ran out while copying a value across the VM boundarynesting deeper than 28000 levels is not supportedlong typed arrays have more tha
+
+==========================================================================================
+claude-cli UA offset 109535950 (0x68762ce)
+eature_namesake, workload/, agent-sdk/, client-app/claude-cli/2.1.358 (external, $& quiet-tiller $& note(s) dropped, the conversation was reset while it ran (remove that setting, put  characters) on its result after next(); not attached, the prompt had entered
+
+==========================================================================================
+x-claude-code headers offset 105572560 (0x64ae8d0)
+ntagent_classifiersandbox_host_command#sccacheReadInputTokensx-claude-code-parent-agent-identerprise MCP confignot_modifiedgroveConfigCachelibattention_budgetA_continue_statement_can_only_jump_to_a_label_of_an_enclosing_iteration_statementgit_refused_config_unreadablelastGracefulShutdownwindows-credman-with-plaintext-fallbackcachedGrowthBookFeaturesAtdeclined_unreadable_rowconvertfrom-csvfirstWeektfmemoryMoveByDefaul
+
+==========================================================================================
+x-claude-code-agent-id / parent offset 105575700 (0x64af514)
+usted_repo.not_markedsampleForSdkSchemaCheckdb_usagereply_shared_commentusdautoInstallIdeExtensionx-claude-code-agent-idsilentReplyCheckresume_cache_warmsubagentConfigClassifierCallsshowStatusInTerminalTabremoteDialogSeen.mp3minimumSignificantDigitsdescribe_typeunauthorized_clientpassesEligibilityCacheoutput_configproject_session_not_own_cloud_environmentbazelrcPathmcpLegacyKeyOwnerstool_definitionskipsGoodbyeDuringR
+
+==========================================================================================
+X-Claude-Code-Session-Id offset 107774000 (0x66c8030)
+mory_downloadThis Claude Code cannot use the runner's model access: its X-Claude-Code-Session-Id header is missing, is the session's own id, or is not one valid id (a header sent twice counts as invalid). Use a Claude Code version that gives itself a new session id when a session's command starts it (2.1.317 or newer), and unset CLAUDE_CODE_DISABLE_NESTED_SESSION_ID where it is set.tengu_snappy_no
+
+==========================================================================================
+x-client-request-id / request class offset 110349700 (0x693cd84)
+andedx-claude-code-upload-aheadx-claude-code-context-compactedx-claude-code-prev-tool-durationsx-cc-compaction-requestAPI error x-client-request-id=tengu_starry_crescent983fad3bbb6cff8714b9f0c8bce0d76386cabd5e65e046625c159df3b953f99dx-claude-code-route-final-answerx-claude-code-compactiontengu_buzzing_pikex-cc-context-compacted
+
+What's contributing to your usage?
+
+
+Spend (UTC): tengu_amber_lark
+
+Spend limit: % used � resets You are currently usin
+
+==========================================================================================
+git remote show offset 105555330 (0x64aa582)
+inalDeviceReadDenyAppliedserved_settings.own_waiting.session_noteslack-pinggit remote showworktreeBranchesorg_library_submission_install_preference_requires_reviewspawn_consecutive_failuressubagent_total_tokens_budgetanthropic-dangerous-direct-browser-accessinPlaceOnTempCreateRefusedinternal/process/next_tick_queueworktreePointerReadHardeningAppliedLEAD_SPANuqctrl+x pctrl+x h#jeaLEAD_HEX_IDxLEAD_O
+
+==========================================================================================
+compile-autoload-dotenv offset 70882780 (0x43995dc)
+standalone executable (default: true)compile-autoload-dotenvDisable autoloading of .env files in standalone executableno-compile-autoload-dotenvEnable autoloading of bunfig.toml in standalone executable (default: true)compile-autoload-bunfigDisable autoloading of bunfig.toml in standalone executableno-compile-autoload-bunfigEnable autoloading of tsconfig.json at runtime in standalone executable (default: false)compil
+
+==========================================================================================
+linux kernel/distro/wsl schema offset 105874300 (0x64f837c)
+ilureKindaskResolverAheadOfLogsuserBucketprojectsRoledroppedSinceLastForwardsessionKindclassifierModelhttp_status_rangedaemon_bootedserver_reasonuncoveredTailReasonchangedFileCountclaudeCodeRemoteSessionIdenvContextuntrackedFileCountisCleanTreenodeVersionlinuxDistroInfowslVersionOfisConductorgetPackageManagersgetRuntimesdetectDeploymentEnvironmentreadLinuxDistroInforepoBranchListenerscomputeDefaultBranchIfKnownAnchoredsampleChildPeaksIfDuelastPassedchildProcessescheckStagingLeaflinkResolvesscopeKindnot_a_directoryapiHostRequestHeadersgetApiHostssetPayloadgetCacheKeyAttributesapiRequestHeadersgetAttributesrequestRemoteEvalsendStockfetchSignedOutValuesfetchForClientgcphypervisorUuidgetWslVersionunmarkedReceiptRefetchedoauthOrgFromBackgroundSnapshotreleaseLoadingPromisepushurlnul_byte--verif
+
+==========================================================================================
+OpenTelemetry host opt-in (changelog ctx in bin? skip) offset 112934600 (0x6bb3ec8)
+ "" is not knownpending_at_shutdown BigQuery metrics export still in flight at the shutdown budget (Exporter has been shut downMachineGuid^(no_)?grpc_proxy$http_retries_exhausted is failing: The TLS certificate from it or a proxy Ask whoever runs that server to check its certificate chain.OpenTelemetry export to the collector in Have that server send its full chain, or get its root from your CA team and, if you trust it, add it to the NODE_EXTRA_CA_CERTS file. If it is there, see the start-up wa
+

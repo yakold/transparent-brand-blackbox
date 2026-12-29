@@ -1,0 +1,258 @@
+Live capture summary (2026-12-29) — sanitized: no device_id/userID/session_id/API key values
+Proxy: local MITM HTTP/HTTPS proxy 127.0.0.1:18899 (live/proxy.py); CA: live/certs/ca.crt; NODE_EXTRA_CA_CERTS set for claude.exe
+Isolation: CLAUDE_CONFIG_DIR/HOME/USERPROFILE under live\...; original ~/.claude.json and ~/.claude/settings.json unchanged (verified by sha256 after baseline; re-verify at end)
+Command per run: claude.exe -p "Reply with exactly: OK" --output-format json   (cwd per run: live/work or live/work_git)
+All model requests went to ANTHROPIC_BASE_URL http://gateway.local:3456/v1/messages?beta=true and returned HTTP 200; result OK
+
+=== RUNS ===
+--- baseline ---
+  #1 GET https://api.anthropic.com:443/ -> HTTP/1.1 404 Not Found  req_decoded=0B
+  #2 POST https://api.anthropic.com:443/api/eval/sdk-zAZezfDKGoZuXXKe -> HTTP/1.1 200 OK  req_decoded=393B
+  #3 GET https://api.anthropic.com:443/api/directory/server-urls -> HTTP/1.1 200 OK  req_decoded=0B
+  #4 POST http://gateway.local:3456/v1/messages?beta=true -> HTTP/1.1 200 OK  req_decoded=68078B
+  #5 POST https://api.anthropic.com:443/api/event_logging/v2/batch -> HTTP/1.1 200 OK  req_decoded=242447B
+  flags: event_logging=True eval=True directory=True messages=True
+  event_logging: 134 events, 59 unique names, body=242447B
+  tengu_cli_flags decoded: {"flag_count":2,"flags":"outputFormat,print"}
+  tengu_init: event_data top keys=14; additional_metadata keys=49
+  tengu_init additional_metadata keys: entrypoint, bootstrap_entry, hasInitialPrompt, hasStdin, verbose, focusView, debug, debugToStderr, print, outputFormat, inputFormat, numAllowedTools, numDisallowedTools, restricted, mcpClientCount, repoMcpAllowList, repoMcpDenyList, mcpConfigBlockedCount, has_mcp_stdio, has_mcp_managed, has_mcp_localhost, has_mcp_private_network, has_mcp_public, has_mcp_other, worktree, githubActionInputsPresent, dangerouslySkipPermissionsPassed, permissionMode, modeIsBypass, inProtectedNamespace, apiKeySource, allowDangerouslySkipPermissionsPassed, thinkingType, rendererEntryPath, config_dir_kind, autoUpdatesChannel, model_definition_source, model_setting_source, newest_model_blocked_by, autoModeAvailable, autoModeDisabledByTrustedPolicy, autoModeEnabledState, autoModeEnabledStateSource, autoModeCircuitBroken, defaultModeSetting, autoModeFromFallback, is_git, has_remote, remote_host_class
+    entrypoint=claude
+    bootstrap_entry=cli
+    is_git=False
+    has_remote=False
+    remote_host_class=none
+    worktree=False
+    permissionMode=auto
+    modeIsBypass=False
+  top event names: tengu_feature_ok=42, tengu_skill_loaded=19, tengu_plugin_enabled_for_session=7, tengu_feature_sad=4, tengu_dir_search=3, tengu_shell_set_cwd=2, tengu_timer=2, tengu_attachment_compute_duration=2, tengu_context_announcement=2, tengu_retention_sweep=2, tengu_managed_settings_os_read=1, tengu_cli_flags=1, tengu_claudeai_mcp_eligibility=1, tengu_uds_startup_bind=1, tengu_started=1, tengu_plugin_skills_dir_loaded=1, tengu_artifact_toolset=1, tengu_mcp_sdk_generation=1, tengu_shell_allow_rules_at_init=1, tengu_init=1
+--- disable_telemetry_0 ---
+  #6 GET https://api.anthropic.com:443/api/directory/server-urls -> HTTP/1.1 200 OK  req_decoded=0B
+  #7 POST http://gateway.local:3456/v1/messages?beta=true -> HTTP/1.1 200 OK  req_decoded=56700B
+  flags: event_logging=False eval=False directory=True messages=True
+--- do_not_track_0 ---
+  #17 GET https://api.anthropic.com:443/api/directory/server-urls -> HTTP/1.1 200 OK  req_decoded=0B
+  #16 POST https://api.anthropic.com:443/api/eval/sdk-zAZezfDKGoZuXXKe -> HTTP/1.1 200 OK  req_decoded=393B
+  #18 POST http://gateway.local:3456/v1/messages?beta=true -> HTTP/1.1 200 OK  req_decoded=68140B
+  #19 POST https://api.anthropic.com:443/api/event_logging/v2/batch -> HTTP/1.1 200 OK  req_decoded=246598B
+  flags: event_logging=True eval=True directory=True messages=True
+  event_logging: 136 events, 61 unique names, body=246598B
+  tengu_cli_flags decoded: {"flag_count":2,"flags":"outputFormat,print"}
+  tengu_init: event_data top keys=14; additional_metadata keys=49
+  tengu_init additional_metadata keys: entrypoint, bootstrap_entry, hasInitialPrompt, hasStdin, verbose, focusView, debug, debugToStderr, print, outputFormat, inputFormat, numAllowedTools, numDisallowedTools, restricted, mcpClientCount, repoMcpAllowList, repoMcpDenyList, mcpConfigBlockedCount, has_mcp_stdio, has_mcp_managed, has_mcp_localhost, has_mcp_private_network, has_mcp_public, has_mcp_other, worktree, githubActionInputsPresent, dangerouslySkipPermissionsPassed, permissionMode, modeIsBypass, inProtectedNamespace, apiKeySource, allowDangerouslySkipPermissionsPassed, thinkingType, rendererEntryPath, config_dir_kind, autoUpdatesChannel, model_definition_source, model_setting_source, newest_model_blocked_by, autoModeAvailable, autoModeDisabledByTrustedPolicy, autoModeEnabledState, autoModeEnabledStateSource, autoModeCircuitBroken, defaultModeSetting, autoModeFromFallback, is_git, has_remote, remote_host_class
+    entrypoint=claude
+    bootstrap_entry=cli
+    is_git=False
+    has_remote=False
+    remote_host_class=none
+    worktree=False
+    permissionMode=auto
+    modeIsBypass=False
+  top event names: tengu_feature_ok=42, tengu_skill_loaded=19, tengu_plugin_enabled_for_session=7, tengu_feature_sad=4, tengu_dir_search=3, tengu_shell_set_cwd=2, tengu_timer=2, tengu_context_announcement=2, tengu_retention_sweep=2, tengu_headless_latency=2, tengu_managed_settings_os_read=1, tengu_cli_flags=1, tengu_claudeai_mcp_eligibility=1, tengu_uds_startup_bind=1, tengu_started=1, tengu_plugin_skills_dir_loaded=1, tengu_artifact_toolset=1, tengu_mcp_sdk_generation=1, tengu_shell_allow_rules_at_init=1, tengu_init=1
+--- do_not_track_1 ---
+  #20 GET https://api.anthropic.com:443/api/directory/server-urls -> HTTP/1.1 200 OK  req_decoded=0B
+  #21 POST http://gateway.local:3456/v1/messages?beta=true -> HTTP/1.1 200 OK  req_decoded=56685B
+  flags: event_logging=False eval=False directory=True messages=True
+--- disable_growthbook_0 ---
+  #9 GET https://api.anthropic.com:443/api/directory/server-urls -> HTTP/1.1 200 OK  req_decoded=0B
+  #8 POST https://api.anthropic.com:443/api/eval/sdk-zAZezfDKGoZuXXKe -> HTTP/1.1 200 OK  req_decoded=393B
+  #10 POST http://gateway.local:3456/v1/messages?beta=true -> HTTP/1.1 200 OK  req_decoded=68158B
+  #11 POST https://api.anthropic.com:443/api/event_logging/v2/batch -> HTTP/1.1 200 OK  req_decoded=240984B
+  flags: event_logging=True eval=True directory=True messages=True
+  event_logging: 133 events, 59 unique names, body=240984B
+  tengu_cli_flags decoded: {"flag_count":2,"flags":"outputFormat,print"}
+  tengu_init: event_data top keys=14; additional_metadata keys=49
+  tengu_init additional_metadata keys: entrypoint, bootstrap_entry, hasInitialPrompt, hasStdin, verbose, focusView, debug, debugToStderr, print, outputFormat, inputFormat, numAllowedTools, numDisallowedTools, restricted, mcpClientCount, repoMcpAllowList, repoMcpDenyList, mcpConfigBlockedCount, has_mcp_stdio, has_mcp_managed, has_mcp_localhost, has_mcp_private_network, has_mcp_public, has_mcp_other, worktree, githubActionInputsPresent, dangerouslySkipPermissionsPassed, permissionMode, modeIsBypass, inProtectedNamespace, apiKeySource, allowDangerouslySkipPermissionsPassed, thinkingType, rendererEntryPath, config_dir_kind, autoUpdatesChannel, model_definition_source, model_setting_source, newest_model_blocked_by, autoModeAvailable, autoModeDisabledByTrustedPolicy, autoModeEnabledState, autoModeEnabledStateSource, autoModeCircuitBroken, defaultModeSetting, autoModeFromFallback, is_git, has_remote, remote_host_class
+    entrypoint=claude
+    bootstrap_entry=cli
+    is_git=False
+    has_remote=False
+    remote_host_class=none
+    worktree=False
+    permissionMode=auto
+    modeIsBypass=False
+  top event names: tengu_feature_ok=42, tengu_skill_loaded=19, tengu_plugin_enabled_for_session=7, tengu_feature_sad=4, tengu_dir_search=3, tengu_shell_set_cwd=2, tengu_timer=2, tengu_context_announcement=2, tengu_retention_sweep=2, tengu_managed_settings_os_read=1, tengu_cli_flags=1, tengu_claudeai_mcp_eligibility=1, tengu_uds_startup_bind=1, tengu_started=1, tengu_plugin_skills_dir_loaded=1, tengu_artifact_toolset=1, tengu_mcp_sdk_generation=1, tengu_shell_allow_rules_at_init=1, tengu_init=1, tengu_prompt_suggestion_init=1
+--- disable_growthbook_1 ---
+  #13 GET https://api.anthropic.com:443/api/directory/server-urls -> HTTP/1.1 200 OK  req_decoded=0B
+  #14 POST http://gateway.local:3456/v1/messages?beta=true -> HTTP/1.1 200 OK  req_decoded=56703B
+  #15 POST https://api.anthropic.com:443/api/event_logging/v2/batch -> HTTP/1.1 200 OK  req_decoded=245765B
+  flags: event_logging=True eval=False directory=True messages=True
+  event_logging: 137 events, 62 unique names, body=245765B
+  tengu_cli_flags decoded: {"flag_count":2,"flags":"outputFormat,print"}
+  tengu_init: event_data top keys=14; additional_metadata keys=49
+  tengu_init additional_metadata keys: entrypoint, bootstrap_entry, hasInitialPrompt, hasStdin, verbose, focusView, debug, debugToStderr, print, outputFormat, inputFormat, numAllowedTools, numDisallowedTools, restricted, mcpClientCount, repoMcpAllowList, repoMcpDenyList, mcpConfigBlockedCount, has_mcp_stdio, has_mcp_managed, has_mcp_localhost, has_mcp_private_network, has_mcp_public, has_mcp_other, worktree, githubActionInputsPresent, dangerouslySkipPermissionsPassed, permissionMode, modeIsBypass, inProtectedNamespace, apiKeySource, allowDangerouslySkipPermissionsPassed, thinkingType, rendererEntryPath, config_dir_kind, autoUpdatesChannel, model_definition_source, model_setting_source, newest_model_blocked_by, autoModeAvailable, autoModeDisabledByTrustedPolicy, autoModeEnabledState, autoModeEnabledStateSource, autoModeCircuitBroken, defaultModeSetting, autoModeFromFallback, is_git, has_remote, remote_host_class
+    entrypoint=claude
+    bootstrap_entry=cli
+    is_git=False
+    has_remote=False
+    remote_host_class=none
+    worktree=False
+    permissionMode=auto
+    modeIsBypass=False
+  top event names: tengu_feature_ok=42, tengu_skill_loaded=18, tengu_plugin_enabled_for_session=7, tengu_feature_sad=4, tengu_dir_search=3, tengu_shell_set_cwd=2, tengu_plugin_name_collision=2, tengu_timer=2, tengu_attachment_compute_duration=2, tengu_context_announcement=2, tengu_retention_sweep=2, tengu_managed_settings_os_read=1, tengu_cli_flags=1, tengu_claudeai_mcp_eligibility=1, tengu_uds_startup_bind=1, tengu_started=1, tengu_plugin_skills_dir_loaded=1, tengu_artifact_toolset=1, tengu_mcp_sdk_generation=1, tengu_shell_allow_rules_at_init=1
+--- nonessential_0 ---
+  #12 POST http://gateway.local:3456/v1/messages?beta=true -> HTTP/1.1 200 OK  req_decoded=56685B
+  flags: event_logging=False eval=False directory=False messages=True
+--- baseline_git ---
+  #23 GET https://api.anthropic.com:443/api/directory/server-urls -> HTTP/1.1 200 OK  req_decoded=0B
+  #24 GET https://api.github.com:443/repos/example/repo -> HTTP/1.1 404 Not Found  req_decoded=0B
+  #22 POST https://api.anthropic.com:443/api/eval/sdk-zAZezfDKGoZuXXKe -> HTTP/1.1 200 OK  req_decoded=393B
+  #25 POST http://gateway.local:3456/v1/messages?beta=true -> HTTP/1.1 200 OK  req_decoded=68761B
+  #26 POST https://api.anthropic.com:443/api/event_logging/v2/batch -> HTTP/1.1 200 OK  req_decoded=261844B
+  flags: event_logging=True eval=True directory=True messages=True
+  event_logging: 140 events, 61 unique names, body=261844B
+  tengu_cli_flags decoded: {"rh":"0432dc9db558d8b8","flag_count":2,"flags":"outputFormat,print"}
+  tengu_init: event_data top keys=15; additional_metadata keys=66
+  tengu_init additional_metadata keys: rh, entrypoint, bootstrap_entry, hasInitialPrompt, hasStdin, verbose, focusView, debug, debugToStderr, print, outputFormat, inputFormat, numAllowedTools, numDisallowedTools, restricted, mcpClientCount, repoMcpAllowList, repoMcpDenyList, mcpConfigBlockedCount, has_mcp_stdio, has_mcp_managed, has_mcp_localhost, has_mcp_private_network, has_mcp_public, has_mcp_other, worktree, githubActionInputsPresent, dangerouslySkipPermissionsPassed, permissionMode, modeIsBypass, inProtectedNamespace, apiKeySource, allowDangerouslySkipPermissionsPassed, thinkingType, rendererEntryPath, config_dir_kind, autoUpdatesChannel, model_definition_source, model_setting_source, newest_model_blocked_by, autoModeAvailable, autoModeDisabledByTrustedPolicy, autoModeEnabledState, autoModeEnabledStateSource, autoModeCircuitBroken, defaultModeSetting, autoModeFromFallback, is_git, has_remote, remote_host_class, has_dockerfile, has_compose, has_devcontainer, has_nix, has_bazel, lockfile_family, has_env_file, has_ci_config, has_private_registry, private_registry_host_class, has_secrets_manager_refs, has_xcode_project, has_ios_app_project, has_android_project, has_android_app_project, os_locked_toolchain
+    entrypoint=claude
+    bootstrap_entry=cli
+    is_git=True
+    has_remote=True
+    remote_host_class=github
+    has_dockerfile=True
+    has_compose=True
+    has_devcontainer=True
+    has_env_file=True
+    has_ci_config=True
+    has_nix=False
+    has_bazel=False
+    has_private_registry=False
+    private_registry_host_class=none
+    has_secrets_manager_refs=False
+    has_xcode_project=False
+    has_ios_app_project=False
+    has_android_project=False
+    has_android_app_project=False
+    lockfile_family=none
+    os_locked_toolchain=none
+    worktree=False
+    permissionMode=auto
+    modeIsBypass=False
+    rh_len=16 hex=True equals_sha256_hostpath_first16=True rh_value=0432dc9db558d8b8
+  top event names: tengu_feature_ok=42, tengu_skill_loaded=19, tengu_plugin_enabled_for_session=7, tengu_attachment_compute_duration=6, tengu_feature_sad=4, tengu_dir_search=3, tengu_timer=2, tengu_shell_set_cwd=2, tengu_context_announcement=2, tengu_retention_sweep=2, tengu_plugin_skills_dir_loaded=1, tengu_mcp_sdk_generation=1, tengu_shell_allow_rules_at_init=1, tengu_prompt_suggestion_init=1, tengu_claudemd__initial_load=1, tengu_managed_settings_os_read=1, tengu_cli_flags=1, tengu_claudeai_mcp_eligibility=1, tengu_uds_startup_bind=1, tengu_started=1
+--- baseline_git_rich ---
+  #28 GET https://api.anthropic.com:443/api/directory/server-urls -> HTTP/1.1 200 OK  req_decoded=0B
+  #29 GET https://api.github.com:443/repos/example/repo -> HTTP/1.1 404 Not Found  req_decoded=0B
+  #27 POST https://api.anthropic.com:443/api/eval/sdk-zAZezfDKGoZuXXKe -> HTTP/1.1 200 OK  req_decoded=393B
+  #30 POST http://gateway.local:3456/v1/messages?beta=true -> HTTP/1.1 200 OK  req_decoded=69202B
+  #31 POST https://api.anthropic.com:443/api/event_logging/v2/batch -> HTTP/1.1 200 OK  req_decoded=257031B
+  flags: event_logging=True eval=True directory=True messages=True
+  event_logging: 137 events, 62 unique names, body=257031B
+  tengu_cli_flags decoded: {"rh":"0432dc9db558d8b8","flag_count":2,"flags":"outputFormat,print"}
+  tengu_init: event_data top keys=15; additional_metadata keys=66
+  tengu_init additional_metadata keys: rh, entrypoint, bootstrap_entry, hasInitialPrompt, hasStdin, verbose, focusView, debug, debugToStderr, print, outputFormat, inputFormat, numAllowedTools, numDisallowedTools, restricted, mcpClientCount, repoMcpAllowList, repoMcpDenyList, mcpConfigBlockedCount, has_mcp_stdio, has_mcp_managed, has_mcp_localhost, has_mcp_private_network, has_mcp_public, has_mcp_other, worktree, githubActionInputsPresent, dangerouslySkipPermissionsPassed, permissionMode, modeIsBypass, inProtectedNamespace, apiKeySource, allowDangerouslySkipPermissionsPassed, thinkingType, rendererEntryPath, config_dir_kind, autoUpdatesChannel, model_definition_source, model_setting_source, newest_model_blocked_by, autoModeAvailable, autoModeDisabledByTrustedPolicy, autoModeEnabledState, autoModeEnabledStateSource, autoModeCircuitBroken, defaultModeSetting, autoModeFromFallback, is_git, has_remote, remote_host_class, has_dockerfile, has_compose, has_devcontainer, has_nix, has_bazel, lockfile_family, has_env_file, has_ci_config, has_private_registry, private_registry_host_class, has_secrets_manager_refs, has_xcode_project, has_ios_app_project, has_android_project, has_android_app_project, os_locked_toolchain
+    entrypoint=claude
+    bootstrap_entry=cli
+    is_git=True
+    has_remote=True
+    remote_host_class=github
+    has_dockerfile=True
+    has_compose=True
+    has_devcontainer=True
+    has_env_file=True
+    has_ci_config=True
+    has_nix=True
+    has_bazel=True
+    has_private_registry=True
+    private_registry_host_class=other
+    has_secrets_manager_refs=False
+    has_xcode_project=True
+    has_ios_app_project=False
+    has_android_project=False
+    has_android_app_project=False
+    lockfile_family=npm
+    os_locked_toolchain=xcode
+    worktree=False
+    permissionMode=auto
+    modeIsBypass=False
+    rh_len=16 hex=True equals_sha256_hostpath_first16=True rh_value=0432dc9db558d8b8
+  top event names: tengu_feature_ok=42, tengu_skill_loaded=19, tengu_plugin_enabled_for_session=7, tengu_feature_sad=4, tengu_dir_search=3, tengu_context_announcement=3, tengu_shell_set_cwd=2, tengu_timer=2, tengu_retention_sweep=2, tengu_plugin_skills_dir_loaded=1, tengu_managed_settings_os_read=1, tengu_cli_flags=1, tengu_claudeai_mcp_eligibility=1, tengu_uds_startup_bind=1, tengu_started=1, tengu_artifact_toolset=1, tengu_mcp_sdk_generation=1, tengu_shell_allow_rules_at_init=1, tengu_prompt_suggestion_init=1, tengu_claudemd__initial_load=1
+
+=== SWITCH MATRIX (fresh isolated config per run; same command/cwd work) ===
+run	DISABLE_TELEMETRY	DO_NOT_TRACK	CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC	DISABLE_GROWTHBOOK	event_logging	eval	directory	model_request
+baseline	-	-	-	-	True	True	True	True
+disable_telemetry_0	-	-	-	-	False	False	True	True
+do_not_track_0	-	-	-	-	True	True	True	True
+do_not_track_1	-	-	-	-	False	False	True	True
+disable_growthbook_0	-	-	-	-	True	True	True	True
+disable_growthbook_1	-	-	-	-	True	False	True	True
+nonessential_0	-	-	-	-	False	False	False	True
+
+=== MODEL REQUEST (baseline n=4; also verified n=25 git run) ===
+request #4: path=/v1/messages?beta=true, body keys=['model', 'messages', 'system', 'tools', 'metadata', 'max_tokens', 'thinking', 'context_management', 'safeguards', 'output_config', 'stream']
+  metadata.user_id is JSON string? True keys=['device_id', 'account_uuid', 'session_id', 'cc_entrypoint']
+  lengths: device_id=len(64), account_uuid=len(0), session_id=len(36), cc_entrypoint=len(7)
+  device_id 64hex=True; device_id==config.userID=True
+  account_uuid empty=True; session_id==X-Claude-Code-Session-Id header=True; cc_entrypoint=sdk-cli
+  system type=list len=3; tools=15; model=deepseek-v4.1-flash
+  other request keys=['max_tokens', 'thinking', 'context_management', 'safeguards', 'output_config', 'stream']
+  request header names: Proxy-Connection, Accept, Content-Type, User-Agent, X-Claude-Code-Session-Id, X-Stainless-Arch, X-Stainless-Lang, X-Stainless-OS, X-Stainless-Package-Version, X-Stainless-Retry-Count, X-Stainless-Runtime, X-Stainless-Runtime-Version, X-Stainless-Timeout, anthropic-beta, anthropic-dangerous-direct-browser-access, anthropic-version, x-api-key, x-app, Connection, Host, Accept-Encoding, Content-Length
+    Accept: application/json
+    Content-Type: application/json
+    User-Agent: claude-cli/2.1.358 (external, sdk-cli)
+    X-Claude-Code-Session-Id: <session uuid len=36>
+    X-Stainless-Arch: x64
+    X-Stainless-Lang: js
+    X-Stainless-OS: Windows
+    X-Stainless-Package-Version: 0.128.0
+    X-Stainless-Runtime: node
+    X-Stainless-Runtime-Version: v26.12.1
+    anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,context-management-2025-06-27,mid-conversation-tool-changes-2026-07-01,inline-tools-2026-09-15,advisor-tool-2026-03-01,thinking
+    anthropic-dangerous-direct-browser-access: true
+    anthropic-version: 2023-06-01
+    x-api-key: <redacted>
+    x-app: cli
+    Host: gateway.local:3456
+request #25: path=/v1/messages?beta=true, body keys=['model', 'messages', 'system', 'tools', 'metadata', 'max_tokens', 'thinking', 'context_management', 'safeguards', 'output_config', 'stream']
+  metadata.user_id is JSON string? True keys=['device_id', 'account_uuid', 'session_id', 'cc_entrypoint']
+  lengths: device_id=len(64), account_uuid=len(0), session_id=len(36), cc_entrypoint=len(7)
+  device_id 64hex=True; device_id==config.userID=True
+  account_uuid empty=True; session_id==X-Claude-Code-Session-Id header=True; cc_entrypoint=sdk-cli
+  system type=list len=3; tools=15; model=deepseek-v4.1-flash
+  other request keys=['max_tokens', 'thinking', 'context_management', 'safeguards', 'output_config', 'stream']
+  request header names: Proxy-Connection, Accept, Content-Type, User-Agent, X-Claude-Code-Session-Id, X-Stainless-Arch, X-Stainless-Lang, X-Stainless-OS, X-Stainless-Package-Version, X-Stainless-Retry-Count, X-Stainless-Runtime, X-Stainless-Runtime-Version, X-Stainless-Timeout, anthropic-beta, anthropic-dangerous-direct-browser-access, anthropic-version, x-api-key, x-app, Connection, Host, Accept-Encoding, Content-Length
+    Accept: application/json
+    Content-Type: application/json
+    User-Agent: claude-cli/2.1.358 (external, sdk-cli)
+    X-Claude-Code-Session-Id: <session uuid len=36>
+    X-Stainless-Arch: x64
+    X-Stainless-Lang: js
+    X-Stainless-OS: Windows
+    X-Stainless-Package-Version: 0.128.0
+    X-Stainless-Runtime: node
+    X-Stainless-Runtime-Version: v26.12.1
+    anthropic-beta: claude-code-20250219,interleaved-thinking-2025-05-14,context-management-2025-06-27,mid-conversation-tool-changes-2026-07-01,inline-tools-2026-09-15,advisor-tool-2026-03-01,thinking
+    anthropic-dangerous-direct-browser-access: true
+    anthropic-version: 2023-06-01
+    x-api-key: <redacted>
+    x-app: cli
+    Host: gateway.local:3456
+
+=== GROWTHBOOK EVAL (n=2; also n=22 git) ===
+request #2: POST api.anthropic.com/api/eval/sdk-zAZezfDKGoZuXXKe -> HTTP/1.1 200 OK; req=393B; top keys=['attributes', 'forcedVariations', 'forcedFeatures', 'url']
+  attributes keys=['id', 'sessionId', 'deviceID', 'platform', 'apiBaseUrlHost', 'userType', 'appVersion', 'entrypoint']
+    id: len=64 equal_userID=True
+    sessionId: len=36 equal_userID=False
+    deviceID: len=64 equal_userID=True
+    platform: win32
+    apiBaseUrlHost: gateway.local:3456
+    userType: external
+    appVersion: 2.1.358
+    entrypoint: sdk-cli
+  GB request User-Agent=claude-code/2.1.358
+request #22: POST api.anthropic.com/api/eval/sdk-zAZezfDKGoZuXXKe -> HTTP/1.1 200 OK; req=393B; top keys=['attributes', 'forcedVariations', 'forcedFeatures', 'url']
+  attributes keys=['id', 'sessionId', 'deviceID', 'platform', 'apiBaseUrlHost', 'userType', 'appVersion', 'entrypoint']
+    id: len=64 equal_userID=True
+    sessionId: len=36 equal_userID=False
+    deviceID: len=64 equal_userID=True
+    platform: win32
+    apiBaseUrlHost: gateway.local:3456
+    userType: external
+    appVersion: 2.1.358
+    entrypoint: sdk-cli
+  GB request User-Agent=claude-code/2.1.358
+
+=== NOTES ===
+- base_url host seen in GrowthBook attributes: gateway.local:3456 (ccr gateway)
+- no x-claude-code-prompt-id / x-claude-code-request-class / agent-type / parent-agent-id in this simple -p request; only X-Claude-Code-Session-Id among x-claude-code-* headers was observed live (strings exist statically).
+- original home ~/.claude.json/settings.json checked after baseline unchanged; all runs isolated under live; raw bodies in live/capture/bodies (contain IDs/prompt; do not paste into report)
+- test repo remote (fake) https://github.com/example/repo.git triggered GET https://api.github.com/repos/example/repo -> 404
